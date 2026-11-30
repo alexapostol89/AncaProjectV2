@@ -2,13 +2,7 @@ import { Check, Sparkles } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import BookingLink from '../components/BookingLink';
 import '../Css/Pricing.css';
-
-/** Prices are data, not text: same in every language. Same order as pricing.plans in the locale files. */
-const prices = [
-    { amount: '200', popular: false },
-    { amount: '720', popular: true },
-    { amount: '1360', popular: false },
-];
+import publicChatContent from '../content/publicChatContent.json';
 
 export default function Pricing() {
     const { t } = useTranslation();
@@ -23,7 +17,7 @@ export default function Pricing() {
 
             <div className="pricing-grid">
                 {plans.map((plan, idx) => {
-                    const { amount, popular } = prices[idx];
+                    const { amount, popular } = publicChatContent.prices[idx];
                     return (
                         <div key={plan.name} className={`pricing-card ${popular ? 'popular' : ''}`}>
                             {popular && <div className="popular-badge"><Sparkles size={14} /> {t('pricing.popular')}</div>}

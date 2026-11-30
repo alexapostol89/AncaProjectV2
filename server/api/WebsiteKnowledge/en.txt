@@ -1,0 +1,266 @@
+Public website content (language: en)
+This is the complete text and factual content for the public Home, About, Services, Education, Pricing, Contact, Journal, Booking, Booking Errors, and Footer sections.
+Use these facts to answer the visitor. Search across all relevant sections before deciding information is missing.
+
+[home]
+home.subtitle: Private Practice
+home.title: A space for listening, acceptance, and transformation
+home.lead: My mission is to gently accompany you on your journey of self-discovery, offering a confidential and non-judgmental space.
+home.description: Whether you are experiencing anxiety, going through a difficult transition, or want to better understand patterns that hold you back, integrative psychotherapy offers tools to support meaningful change.
+home.book: Book a session
+home.about: About me
+home.prev: Previous slide
+home.next: Next slide
+home.support: How I can support you
+home.journey: Every therapeutic journey is unique and adapted to your own pace.
+home.individual: Individual psychotherapy
+home.individualDesc: Explore emotions, manage anxiety, move through difficult times, and regain inner clarity.
+home.growth: Personal development
+home.growthDesc: Improve relationships, build self-esteem, and develop healthy boundaries.
+home.counseling: Counselling and support
+home.counselingDesc: A warm, empathetic, confidential space to understand the challenges in your daily life.
+home.details: Service details
+home.photoAlt: Anca – psychotherapist
+home.slide: Slide {{number}}
+
+[about]
+about.subtitle: A little about me
+about.hello: Hello, I’m Anca Alexandra Berbunschi
+about.lead: I am a psychologist and integrative psychotherapist in training. I love nature, cats, and honest conversations that bring clarity and meaning.
+about.intro: I believe everyone has inner resources for healing. Sometimes, though, we need a guide and a warm presence to help us through moments of confusion.
+about.value1: A space without judgment
+about.value1d: Confidentiality, unconditional acceptance, and genuine empathy.
+about.value2: An integrative approach
+about.value2d: Flexible techniques tailored to your emotional needs and pace.
+about.value3: An authentic therapeutic relationship
+about.value3d: We build a relationship based on trust, safety, and mutual respect.
+about.story.0: I am 33 and I like my age. I have two adopted cats and love them dearly.
+about.story.1: Psychology was a second chance I gave myself, and it helped me find myself again. I enjoy growing personally and professionally. I am proud of how far I have come, though I still have difficult days. That makes me human, and I try not to treat others in ways I would not want to be treated.
+about.story.2: In our sessions, I bring knowledge that I continually update from scientifically sound sources, and I am ready to meet you with all your feelings and thoughts. I have gathered the theory and practical methods that may help.
+about.story.3: I am honest, direct when needed, and careful with the person in front of me. I will not promise a miraculous recovery in a set time. I will help you understand yourself and work toward feeling better by the end of our work together.
+about.story.4: I will also encourage you to work on yourself between our sessions.
+about.testimonial: “I felt heard, guided, supported, validated, and understood. For the first time, someone was not judging me, but seeing me exactly as I am.”
+about.choose: Choose what feels right for you
+about.offerings.0: Individual sessions online or in person in Iași
+about.offerings.1: An intensive personal development programme by email
+about.offerings.2: Articles, free resources, and a guided journal for expat women (RO & EN)
+about.next: Take the next step
+about.nextText: If you feel ready to stop carrying everything alone, I am here.
+about.free: Book a free, no-obligation 15-minute conversation so we can meet and you can see whether my approach feels right for you.
+about.book: Book a free 15-minute call
+about.photoAlt: Anca Alexandra Berbunschi – psychologist
+
+[services]
+services.subtitle: Support and guidance
+services.title: Services
+services.items.0.title: Individual psychotherapy
+services.items.0.description: One-to-one sessions for anxiety, depression, panic attacks, grief, or self-esteem concerns.
+services.items.0.details.0: Duration: 50 minutes
+services.items.0.details.1: In person or online
+services.items.0.details.2: Weekly frequency
+services.items.1.title: Personal development and self-awareness
+services.items.1.description: For anyone who wants to explore their potential, understand behavioural patterns, and build more fulfilling relationships.
+services.items.1.details.0: Duration: 50 minutes
+services.items.1.details.1: Clear goal setting
+services.items.1.details.2: Practical exercises and reflection
+services.items.2.title: Online psychological counselling
+services.items.2.description: Flexible video sessions (WhatsApp / Zoom) from the comfort of home, wherever you live.
+services.items.2.details.0: Duration: 50 minutes
+services.items.2.details.1: Flexible scheduling
+services.book: Book a session
+
+[education]
+education.subtitle: Training and credentials
+education.title: Education and professional training
+education.certificate: Professional practice certificate
+education.items.0.date: Professional training
+education.items.0.title: Psychotherapist in training in integrative psychotherapy
+education.items.0.org: Romanian Association of Integrative Psychotherapy (psihoterapieintegrativa.ro)
+education.items.0.desc: Advanced training in integrative methods for understanding and healing psychological processes.
+education.items.1.date: University master’s degree
+education.items.1.title: Master’s degree in Psychology
+education.items.1.org: Faculty of Psychology and Education Sciences — “Alexandru Ioan Cuza” University of Iași
+education.items.1.desc: Advanced studies in psychology and clinical research.
+education.items.2.date: University bachelor’s degree
+education.items.2.title: Bachelor’s degree in Psychology
+education.items.2.org: Faculty of Psychology, Education Sciences and Social Work — “Petre Andrei” University of Iași
+education.items.2.desc: A solid theoretical and practical foundation in psychological sciences and human support.
+education.items.3.date: Professional practice certificates
+education.items.3.title: Registration number: 29283
+education.items.3.org: College of Psychologists of Romania (COPSI)
+education.items.3.desc: Certificates in Clinical Psychology and Educational Psychology, school counselling, and career guidance.
+education.items.4.date: Specialisation / advanced course
+education.items.4.title: Compassionate Inquiry: healing deep traumatic wounds
+education.items.4.org: Speaker: Gabor Maté (PESI)
+education.items.4.desc: A therapeutic approach focused on understanding deep trauma and using compassion as a tool for inner transformation.
+education.prev: Previous
+education.next: Next
+education.certificateAlt: Professional practice certificate – Anca Alexandra Berbunschi
+
+[pricing]
+pricing.subtitle: Transparent fees
+pricing.title: Pricing and packages
+pricing.plans.0.name: Individual session
+pricing.plans.0.period: / session (50 min)
+pricing.plans.0.description: A good way to begin therapy or attend occasional sessions.
+pricing.plans.0.features.0: 50-minute session
+pricing.plans.0.features.1: In person or online
+pricing.plans.0.features.2: Initial assessment and therapy plan
+pricing.plans.0.features.3: Complete confidentiality
+pricing.plans.1.name: Package of 4 sessions
+pricing.plans.1.period: / month (4 sessions)
+pricing.plans.1.description: A recommended option for continuity and lasting progress.
+pricing.plans.1.features.0: Four 50-minute sessions
+pricing.plans.1.features.1: Guaranteed weekly time slot
+pricing.plans.1.features.2: Save 10%
+pricing.plans.1.features.3: Reflection and work materials included
+pricing.plans.1.features.4: Email support between sessions
+pricing.plans.2.name: Package of 8 sessions
+pricing.plans.2.period: / 2 months (8 sessions)
+pricing.plans.2.description: For a deeper, steady therapeutic process over the medium term.
+pricing.plans.2.features.0: Eight 50-minute sessions
+pricing.plans.2.features.1: Save 15%
+pricing.plans.2.features.2: Priority booking
+pricing.plans.2.features.3: Reschedule up to 24 hours ahead
+pricing.popular: Most popular
+pricing.choose: Choose this package
+
+[contact]
+contact.subtitle: Take the first step
+contact.title: Contact and appointments
+contact.talk: Let’s talk
+contact.intro: If you feel ready to start therapy or have questions about sessions, please get in touch.
+contact.location: Location
+contact.address: Practice: Iași, Romania / Online sessions via Zoom or WhatsApp
+contact.hours: Hours
+contact.schedule: Monday – Friday: 09:00 – 19:00
+contact.form: Send a message
+contact.name: Full name
+contact.email: Email
+contact.phone: Phone
+contact.session: Preferred session type
+contact.online: Online (Google Meet / Zoom)
+contact.physical: In person (at the practice)
+contact.unsure: I’m not sure; I’d like a recommendation
+contact.message: Message / What brings you to therapy?
+contact.placeholder: Write a few thoughts...
+contact.hint: This form is not monitored continuously and is not suitable for emergencies. In an emergency, call 112.
+contact.consent: I have read and agree to the Privacy Policy.
+contact.send: Send message
+contact.sending: Sending...
+contact.sent: Your message has been sent.
+contact.nameError: Please enter your name.
+contact.emailError: Please enter a valid email address.
+contact.messageError: Your message must be at least 10 characters.
+contact.consentError: Please agree before sending your message.
+contact.serverError: Something went wrong. Please try again.
+contact.namePlaceholder: e.g. Maria Popescu
+
+[journal]
+journal.subtitle: A guide to transformation & introspection
+journal.title: The Expat Woman’s Journal
+journal.tagline: Thoughts and feelings of a woman blossoming far from her roots
+journal.quote1: “The author has created a tool that truly adds value to my life. Filling in this guide feels like a ritual – a hygge moment carved out of the daily rush, where I can take care of myself and process my emotions as an expat. On top of all that, it comes with an amazing group of women from all over the world – a community I can connect with just one click away. The best gift you can give yourself 💯”
+journal.quote1Source: (Amazon customer)
+journal.whyTitle: Why I wrote this journal
+journal.why.0: I left Romania full of excitement, because I was tired of crying and of living with anger and guilt. I left because I could no longer stay.
+journal.why.1: If you, too, are a woman living far from the country that shaped you, but where you no longer felt you belonged, then you know what I am talking about.
+journal.why.2: The Expat Woman’s Journal is not a classic journal. No little hearts, no motivational affirmations. It is a therapeutic space. Clear, honest, sometimes uncomfortable, but deeply liberating.
+journal.why.3: A place where you can finally sit with yourself, without apologising for feeling too much or for not being enough.
+journal.why.4: It contains questions that dig into deep layers, and exercises designed by a woman psychologist who left, tore herself away from her roots, cried from longing and hardship, and learned to put herself back together.
+journal.whyPromise: It does not promise healing. It promises that you will no longer feel like you are the only one.
+journal.featuresTitle: What is inside the journal?
+journal.features.0: Written in Romanian
+journal.features.1: 52 therapeutic themes dedicated to expat women
+journal.features.2: Questions about emotions, relationships, needs, longing and identity
+journal.features.3: Moments of introspection and presence with yourself
+journal.features.4: Space for gratitude, reflection and plans for your well-being
+journal.audience: It is for you if you are blossoming far from your roots. An honest gift for any Romanian expat woman, or for yourself.
+journal.quote2: “The author of this journal asks important questions about one’s new life, identity and self-perception. The journal deepens and supports a good analysis of one’s current situation. It is an excellent tool for finding yourself again or for connecting with your (new?) self. I warmly recommend it if you need a guide to bring order to your thoughts, feelings and life.”
+journal.quote2Author: — Cristina-Maria Amorsen, Amazon customer
+journal.refugeTitle: A place of refuge and inner order
+journal.refuge.0: If you are an expat woman too, you already know that beyond beautiful landscapes and new cultures come longing, fears, unanswered questions, emotions that are hard to carry and needs you keep putting off. This journal is your place of refuge. The space where you can bring order to your thoughts, emotions and wishes, without a mask.
+journal.refuge.1: It is not just a journal for writing down what you did today. It is a 52-week guide that invites you to sit with yourself, take a break from the to-do list of life far from your roots, and ask your soul how it feels. Through weekly themes, meaningful questions and moments of introspection, the journal helps you understand your emotions, recognise which relationships nourish you and which drain you, and discover what “home” means to you, beyond coordinates on a map.
+journal.psyQuote: “Reading Anca’s journal, I realised how much I would have wished for a tool like this to document my experience as an expat woman more than 10 years ago. Many of my feelings from back then have been lost, and when I try to remember them, I realise that my perception has changed in the meantime... Through this journal, Anca manages to map an extremely deep journey, tracing the borders of a new identity and drawing emotional landscapes of boundless beauty. At the end of this journey you will find yourself – much stronger, wiser and more aware – and may everything you have recorded in this journal become the most beautiful success story: YOURS!”
+journal.psyAuthor: Roxana Dumitrașcu – psychologist
+journal.tocTitle: Contents
+journal.tocIntroLabel: Intro
+journal.tocIntro: Introduction: about the journal, its purpose and the author’s thoughts
+journal.chapterLabel: Ch.
+journal.chapters.0: 1. Identity and personal transformation
+journal.chapters.1: 2. Life as an expat – adapting and belonging
+journal.chapters.2: 3. The relationship with yourself
+journal.chapters.3: 4. Relationships with others
+journal.chapters.4: 5. Emotions, fears and vulnerabilities
+journal.chapters.5: 6. Longing and the connection with Romania
+journal.chapters.6: 7. Cultural integration
+journal.chapters.7: 8. Resources, habits and safe spaces
+journal.chapters.8: 9. Resilience and personal lessons
+journal.chapters.9: 10. Gratitude and self-celebration
+journal.tocOutroLabel: Outro
+journal.tocOutro: End of the journal & closing reflections – who am I today, after this journey?
+journal.buyTitle: Order it now
+journal.buyText: Choose the Amazon site for the country you live in:
+
+[booking]
+booking.subtitle: Online / Iași
+booking.title: Book a session
+booking.intro: Choose a Monday–Saturday date and an available 50-minute session. Sessions are available from 10:00 to 20:00 Romania time (Europe/Bucharest).
+booking.date: Date
+booking.loading: Loading available times…
+booking.availableTimes: Available times
+booking.none: No available times on this date. Please try another day.
+booking.confirm: Request session
+booking.approvalNote: Your request is reviewed by the practice. You will receive a confirmation email and a calendar invitation once it is approved.
+booking.requested: Your request has been sent. You will receive an email at {{email}} as soon as the session is confirmed.
+booking.myRequests: Your session requests
+booking.status.Pending: Awaiting approval
+booking.status.Approved: Confirmed
+booking.status.Rejected: Declined
+
+[bookingErrors]
+bookingErrors.slotTaken: This time is no longer available. Please choose another one.
+bookingErrors.tooManyPending: You already have 3 requests awaiting approval. Please wait for a reply before sending more.
+bookingErrors.notConfigured: Online booking is being set up. Please contact the practice directly.
+bookingErrors.invalidTime: Choose an available time between 10:00 and 20:00 Romania time, within the next 90 days.
+bookingErrors.notPending: This request has already been handled.
+bookingErrors.inPast: The session time has already passed. Decline the request instead.
+bookingErrors.calendarBusy: That time is already taken in Google Calendar. Decline the request or free the time in the calendar.
+bookingErrors.tooManyRequests: Too many attempts. Please wait a minute and try again.
+bookingErrors.networkError: Could not reach the server. Check your connection and try again.
+bookingErrors.generic: Something went wrong. Please try again.
+
+[footer]
+footer.tagline: Private Psychology Practice
+footer.copyright: Made with care for inner balance.
+
+[prices]
+Individual session: 200 RON / session (50 min). A good way to begin therapy or attend occasional sessions. 50-minute session In person or online Initial assessment and therapy plan Complete confidentiality
+Package of 4 sessions: 720 RON / month (4 sessions). A recommended option for continuity and lasting progress. Four 50-minute sessions Guaranteed weekly time slot Save 10% Reflection and work materials included Email support between sessions
+Package of 8 sessions: 1360 RON / 2 months (8 sessions). For a deeper, steady therapeutic process over the medium term. Eight 50-minute sessions Save 15% Priority booking Reschedule up to 24 hours ahead
+
+[additional public website facts]
+site fact: The public booking page is for registered clients. A booking request is pending until approved by the practice.
+site fact: Public pages: /despre, /servicii, /studii (redirects to Studies within About), /preturi, /contact, /jurnal, /recenzii, and /resurse-gratuite. Booking is at /booking.
+site fact: For direct contact, use the form on /contact. Do not invent a phone number or email address.
+
+[reviews: original Romanian text]
+review.1: Sesiunile cu tine sunt cea mai bună investiție în mine din ultimul an.
+review.2: Mi-am schimbat complet viața, mi-am salvat căsnicia și familia, am redescoperit cine sunt. — A.C.
+review.3: Pentru mine, procesul cu Anca a fost ca momentul acela în care un copil învață să meargă pe bicicletă. La început îți este teamă. Nu ai echilibru. Te uiți în jos, te îndoiești, aproape că vrei să renunți înainte să începi. Anca este acel om care ține bicicleta din spate. Nu îți controlează direcția. Nu pedalează în locul tău. Doar ține ferm, suficient cât să știi că nu vei cădea. Îți spune să te uiți înainte. Să ai încredere. La un moment dat, realizezi că pedalezi singură și ea e acolo, într-un colț, bătând din palme pentru tine ❤️. În ședințe nu am primit soluții rapide sau rețete pentru viață. Am primit ceva mult mai valoros: prezență reală, răbdare, un spațiu sigur în care am putut fi vulnerabilă, uneori dezordonată emoțional, fără să mă simt judecată. Problemele nu dispăreau peste noapte, dar nu mai păreau imposibil de dus, pentru că învățam să îmi țin singură echilibrul. Simt profundă recunoștință și admirație pentru felul în care lucrează și pentru omul care este, pentru delicatețea cu care susține, pentru claritatea cu care oglindește și pentru liniștea pe care o aduce într-un proces atât de fragil. — A.B.
+review.4: Îmi fac foarte bine interacțiunile cu tine. Mă simt mult mai stăpână pe mine și mai hotărâtă în relațiile cu ceilalți. Îmi spun punctul de vedere cu mai mult curaj, fără teama că pierd oamenii din viața mea dacă nu le fac pe plac. — Ș.C.
+review.5: Sunt atât de recunoscătoare că am ocazia să vorbesc cu tine, să fiu ghidată de tine. Pe cont propriu a fost foarte greu. Mă bucur enorm că trec prin acest proces acum și nu mai târziu, când poate ar fi fost prea târziu… chiar n-am suficiente cuvinte să-ți mulțumesc pentru asta. — A.B.
+review.6: Mulțumesc pentru tot sprijinul, empatia, răbdarea și căldura pe care le ai în fiecare interacțiune și ședință. Mulțumesc pentru că nu „trebuie”, pentru răbdarea de a mă lăsa să decid singură când să abordez conștientizările de care am nevoie și pentru ghidarea atât de subtilă, dar atât de importantă. Îmi dai curaj și încredere că pot face asta și fără ajutor, dar că este perfect în regulă să îl cer. Mulțumesc pentru fiecare gând bun și grijă. — A.V.
+review.7: Dacă ești în căutarea unui specialist cu care îți dorești să simți o conexiune pozitivă și confortabilă și care are experiența și expertiza potrivită pentru a aborda nevoile și așteptările tale, Anca este persoana pe care o cauți. Am simțit că ea are încredere în mine și astfel pot și eu să am încredere în ea. M-am simțit motivată și susținută, lucru care a contat enorm. Chiar din primele minute de la prima mea interacțiune cu Anca am simțit că sunt în siguranță, că eu și toate fricile mele ne putem relaxa pentru că ea e omul care o să mă îndrume așa cum am nevoie.
+review.8: Am explorat amintiri și experiențe din trecut care au avut un impact asupra modului în care mă raportam la mine și la lumea din jurul meu. Aceste descoperiri m-au ajutat să înțeleg mai bine motivele din spatele unor reacții emoționale și comportamentale și să identific anumite modele nesănătoase. — I.F.
+review.9: Mulțumesc din suflet pentru răbdare, înțelegere, sprijin și tot suportul emoțional oferit. Fără ghidarea ta nu aș fi reușit să îmi recâștig demnitatea și să ridic capul din pământ. Astăzi, datorită ție, pot să spun că sunt un om integru, mă accept și mă iubesc pe mine. Îți mulțumesc din suflet pentru timpul acordat, exercițiile și sfaturile date; au ajutat și încă ajută în continuare foarte mult. Recomand cu sufletul deschis ședințele cu tine și te pomenesc de fiecare dată când am ocazia, faci mult bine pe unde treci! Mulțumesc mult încă o dată! — P.M.S.
+review.10: Totodată vreau să îți mulțumesc din suflet pentru tot sprijinul, răbdarea și înțelegerea pe care mi le oferi. Fiecare ședință cu tine mă ajută să mă cunosc mai bine și să fac pași reali spre vindecare. Mă simt în siguranță și ascultată în prezența ta, iar asta înseamnă enorm pentru mine. Sunt recunoscătoare pentru empatia și profesionalismul tău și mă bucur că te am alături în acest proces. — E.L.
+
+[free resources: original Romanian titles and descriptions]
+resource.1: Meditație ghidată — Un moment de liniște și reconectare cu tine. — URL: https://drive.google.com/file/d/1fWHRb2YmG-2hOW527iuHSq81N6uNj4od/view?usp=drivesdk
+resource.2: Exercițiu – credințe și imagine de sine — Un exercițiu de explorare a convingerilor și a felului în care te vezi. — URL: https://drive.google.com/file/d/1JYRem3NIpVF4amzID7N6ajJhdy7A6kJw/view?usp=sharing
+resource.3: Checklist – ești într-o relație toxică? — Întrebări de reflecție despre relația în care te afli. — URL: https://drive.google.com/file/d/1qGOBVr4l0-Esjqw3WjAw2pY5rDZYqoH-/view?usp=sharing — Notice: Acesta nu este un instrument de evaluare sau de diagnosticare.
+resource.4: Verifică dacă pot fi psihologul tău — Află mai multe despre potrivirea dintre nevoile tale și felul meu de lucru. — URL: https://www.canva.com/design/DAGlduS_BRo/qgn7SGiXY79toTxBolK2EA/view?utlId=h7db388648b&utm_campaign=designshare&utm_content=DAGlduS_BRo&utm_medium=link2&utm_source=uniquelinks
+resource.5: Verifică aici câte green flags are relația în care te afli — Un material pentru a reflecta la semnele sănătoase din relația ta. — URL: https://docs.google.com/document/d/1FHvXqQowa5WR3qhYAUmgB0UVlDmRomJD/edit?ouid=106534623022613858945&rtpof=true&sd=true&usp=sharing
+resource.6: Minighid gratuit – Primul ajutor pentru anxietate. 5 pași rapizi pentru a te simți în siguranță — Un minighid cu cinci pași pentru momentele în care apare anxietatea. — URL: https://www.canva.com/design/DAGyYMxZyhc/tz2hyyLCId2rse3ImeRfUQ/edit?utm_campaign=designshare&utm_content=DAGyYMxZyhc&utm_medium=link&utm_source=sharebutton
+resource.7: Meditație ghidată Lacul (demo pachet de meditații pentru relaxare, claritate mintală, stare de siguranță, diminuare overthinking) — O meditație demonstrativă pentru relaxare și claritate mintală. — URL: https://drive.google.com/file/d/16v6DSkHPreUG39PjxwNDNI3hs3tyZHtI/view?usp=sharing

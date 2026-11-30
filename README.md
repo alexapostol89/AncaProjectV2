@@ -425,6 +425,8 @@ fly secrets set -a anca-api \
   Seed__AdminEmail="<admin email>" Seed__AdminPassword="<strong password>"
 ```
 
+The API chatbot uses a generated knowledge corpus of the public website. When public page content changes, refresh it with `npm --prefix client run sync:chat-knowledge` before deploying the API. The repository's root `npm run build` runs this sync automatically.
+
 Then:
 
 1. Apply new migrations to production: `dotnet ef database update --connection "<main branch connection string>"`

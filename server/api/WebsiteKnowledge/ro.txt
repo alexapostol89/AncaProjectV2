@@ -1,0 +1,266 @@
+Public website content (language: ro)
+This is the complete text and factual content for the public Home, About, Services, Education, Pricing, Contact, Journal, Booking, Booking Errors, and Footer sections.
+Use these facts to answer the visitor. Search across all relevant sections before deciding information is missing.
+
+[home]
+home.subtitle: Cabinet Individual
+home.title: Un spațiu de ascultare, acceptare și transformare
+home.lead: Misiunea mea este de a te însoți cu blândețe pe drumul cunoașterii de sine, oferindu-ți un mediu confidențial și lipsit de judecată.
+home.description: Fie că te confrunți cu stări de anxietate, treci printr-o tranziție dificilă sau îți dorești să înțelegi mai profund tiparele care te blochează, psihoterapia integrativă îți pune la dispoziție instrumentele necesare pentru o schimbare reală.
+home.book: Programează o ședință
+home.about: Despre mine
+home.prev: Slide anterior
+home.next: Slide următor
+home.support: Cum te pot sprijini
+home.journey: Fiecare călătorie terapeutică este unică și adaptată ritmului tău personal.
+home.individual: Psihoterapie individuală
+home.individualDesc: Explorarea emoțiilor, gestionarea anxietății, depășirea momentelor dificile și recăpătarea clarității interioare.
+home.growth: Dezvoltare personală
+home.growthDesc: Îmbunătățirea relațiilor, creșterea stimei de sine și construirea unor limite sănătoase.
+home.counseling: Consiliere și suport
+home.counselingDesc: Un spațiu cald, empatic și confidențial, dedicat înțelegerii dificultăților tale zilnice.
+home.details: Detalii despre serviciu
+home.photoAlt: Anca – psihoterapeut
+home.slide: Slide-ul {{number}}
+
+[about]
+about.subtitle: Ce trebuie să știi despre mine
+about.hello: Bună, sunt Anca Alexandra Berbunschi
+about.lead: Sunt psiholog și psihoterapeut integrativ în formare, iubitoare de natură, pisici și conversații autentice care aduc claritate și sens vieții.
+about.intro: Cred cu tărie că fiecare om deține în interior resursele necesare vindecării, însă uneori avem nevoie de un ghid și de o prezență caldă care să ne lumineze drumul prin momentele de confuzie.
+about.value1: Spațiu fără judecată
+about.value1d: Confidențialitate, acceptare necondiționată și empatie autentică.
+about.value2: Abordare integrativă
+about.value2d: Tehnici flexibile, adaptate nevoilor tale emoționale și ritmului tău unic.
+about.value3: Relație terapeutică autentică
+about.value3d: Construim o alianță bazată pe încredere, siguranță și respect reciproc.
+about.story.0: Am 33 de ani și îmi place vârsta mea. Am două pisici adoptate și le iubesc enorm.
+about.story.1: Psihologia a fost a doua șansă pe care mi-am oferit-o și așa m-am regăsit. Îmi place să mă dezvolt personal și profesional. Sunt mândră de evoluția mea, dar am și zile dificile. Asta mă face om, iar eu încerc să nu le fac altora ceea ce mie nu-mi place.
+about.story.2: În ședințe sunt prezentă cu informații pe care le actualizez constant din surse validate științific, pregătită să te însoțesc cu toate stările și gândurile tale. Am adunat teoria, tehnicile și metodele de care ai putea avea nevoie.
+about.story.3: Sunt onestă, directă când e nevoie și am grijă de omul din fața mea. Nu promit vindecare miraculoasă într-un anumit timp. Mă voi asigura că te înțelegi mai bine și că la finalul colaborării noastre ești într-un loc mai bun.
+about.story.4: Îți voi recomanda și te voi încuraja să lucrezi cu tine și între ședințe.
+about.testimonial: „M-am simțit ascultată, ghidată, susținută, validată și înțeleasă. Pentru prima dată nu era cineva care mă judeca, ci cineva care mă vedea exact așa cum sunt.”
+about.choose: Alege ce este potrivit pentru tine
+about.offerings.0: Ședințe individuale online și fizic în Iași
+about.offerings.1: Program intensiv de dezvoltare personală prin email
+about.offerings.2: Articole, resurse gratuite și jurnal ghidat pentru femei expat (RO & EN)
+about.next: Să facem pasul următor
+about.nextText: Dacă simți că nu mai vrei să duci singură tot ce te apasă, sunt aici.
+about.free: Programează o discuție gratuită de 15 minute, fără obligații, ca să ne cunoaștem și să afli dacă stilul meu ți se potrivește.
+about.book: Programează 15 minute gratuite
+about.photoAlt: Anca Alexandra Berbunschi – psiholog
+
+[services]
+services.subtitle: Sprijin și ghidare
+services.title: Servicii oferite
+services.items.0.title: Psihoterapie individuală
+services.items.0.description: Ședințe individuale pentru gestionarea anxietății, depresiei, atacurilor de panică, doliului sau problemelor de stimă de sine.
+services.items.0.details.0: Durată: 50 de minute
+services.items.0.details.1: Format: fizic sau online
+services.items.0.details.2: Frecvență: săptămânală
+services.items.1.title: Dezvoltare personală și autocunoaștere
+services.items.1.description: Pentru cei care vor să își descopere potențialul, să își înțeleagă tiparele și să construiască relații mai armonioase.
+services.items.1.details.0: Durată: 50 de minute
+services.items.1.details.1: Stabilirea unor obiective clare
+services.items.1.details.2: Exerciții practice și reflecție
+services.items.2.title: Consiliere psihologică online
+services.items.2.description: Ședințe flexibile prin video (WhatsApp / Zoom), din confortul casei tale, indiferent de oraș sau țară.
+services.items.2.details.0: Durată: 50 de minute
+services.items.2.details.1: Program flexibil
+services.book: Programează o ședință
+
+[education]
+education.subtitle: Pregătire și acreditări
+education.title: Studii și formare profesională
+education.certificate: Atestat de liberă practică
+education.items.0.date: Formare Profesională
+education.items.0.title: Psihoterapeut în formare în psihoterapie integrativă
+education.items.0.org: Asociația Română de Psihoterapie Integrativă (psihoterapieintegrativa.ro)
+education.items.0.desc: Specializare avansată în metode integrative pentru înțelegerea și vindecarea proceselor psihice.
+education.items.1.date: Studii Universitare de Master
+education.items.1.title: Masterat în Psihologie
+education.items.1.org: Facultatea de Psihologie și Științele Educației — Universitatea „Alexandru Ioan Cuza” din Iași
+education.items.1.desc: Studii aprofundate în domeniul psihologiei și al cercetării clinice.
+education.items.2.date: Studii Universitare de Licență
+education.items.2.title: Licențiată în Psihologie
+education.items.2.org: Facultatea de Psihologie, Științele Educației și Asistență Socială — Universitatea „Petre Andrei” din Iași
+education.items.2.desc: Baze teoretice și practice solide în științele psihologice și asistență umană.
+education.items.3.date: Atestate de Liberă Practică
+education.items.3.title: Cod personal: 29283
+education.items.3.org: Colegiul Psihologilor din România (COPSI)
+education.items.3.desc: Atestate eliberate în Psihologie clinică și Psihologie educațională, consiliere școlară și vocațională.
+education.items.4.date: Specializare / Curs Avansat
+education.items.4.title: Compassionate Inquiry: vindecarea rănilor traumatice profunde
+education.items.4.org: Speaker: Gabor Maté (PESI)
+education.items.4.desc: Abordare terapeutică axată pe înțelegerea traumelor profunde și compasiune ca instrument de transformare interioară.
+education.prev: Înapoi
+education.next: Înainte
+education.certificateAlt: Atestat de liberă practică – Anca Alexandra Berbunschi
+
+[pricing]
+pricing.subtitle: Tarife transparente
+pricing.title: Prețuri și pachete
+pricing.plans.0.name: Ședință individuală
+pricing.plans.0.period: / ședință (50 min)
+pricing.plans.0.description: Ideală pentru începerea procesului terapeutic sau întâlniri ocazionale.
+pricing.plans.0.features.0: Durată: 50 de minute
+pricing.plans.0.features.1: Format fizic sau online
+pricing.plans.0.features.2: Evaluare inițială și plan terapeutic
+pricing.plans.0.features.3: Confidențialitate completă
+pricing.plans.1.name: Pachet 4 ședințe (abonament)
+pricing.plans.1.period: / lună (4 ședințe)
+pricing.plans.1.description: O opțiune recomandată pentru continuitate și rezultate durabile.
+pricing.plans.1.features.0: 4 ședințe a câte 50 de minute
+pricing.plans.1.features.1: Interval orar săptămânal fix
+pricing.plans.1.features.2: Economisești 10%
+pricing.plans.1.features.3: Materiale de lucru și reflecție incluse
+pricing.plans.1.features.4: Suport prin email între ședințe
+pricing.plans.2.name: Pachet 8 ședințe
+pricing.plans.2.period: / 2 luni (8 ședințe)
+pricing.plans.2.description: Pentru un proces terapeutic profund și stabil pe termen mediu.
+pricing.plans.2.features.0: 8 ședințe a câte 50 de minute
+pricing.plans.2.features.1: Economisești 15%
+pricing.plans.2.features.2: Prioritate la programări
+pricing.plans.2.features.3: Reprogramare cu 24 de ore înainte
+pricing.popular: Cel mai recomandat
+pricing.choose: Alege acest pachet
+
+[contact]
+contact.subtitle: Fă primul pas
+contact.title: Contact și programări
+contact.talk: Hai să stăm de vorbă
+contact.intro: Dacă simți că a sosit momentul să începi terapia sau ai întrebări despre ședințe, nu ezita să-mi scrii.
+contact.location: Locație
+contact.address: Cabinet: Iași, România / Ședințe online pe Zoom / WhatsApp
+contact.hours: Program
+contact.schedule: Luni – Vineri: 09:00 – 19:00
+contact.form: Trimite un mesaj
+contact.name: Nume și prenume
+contact.email: Email
+contact.phone: Telefon
+contact.session: Tipul de ședință preferat
+contact.online: Online (Google Meet / Zoom)
+contact.physical: Fizic (la cabinet)
+contact.unsure: Nu sunt sigur(ă), aș dori o recomandare
+contact.message: Mesaj / Ce te aduce la terapie?
+contact.placeholder: Scrie câteva gânduri...
+contact.hint: Acest formular nu este monitorizat permanent și nu este potrivit pentru urgențe. În caz de urgență, sună la 112.
+contact.consent: Am citit și sunt de acord cu Politica de confidențialitate.
+contact.send: Trimite mesajul
+contact.sending: Se trimite...
+contact.sent: Mesajul a fost trimis.
+contact.nameError: Te rugăm să introduci numele tău.
+contact.emailError: Adresa de email nu este validă.
+contact.messageError: Mesajul trebuie să aibă cel puțin 10 caractere.
+contact.consentError: Este necesar acordul pentru a putea trimite mesajul.
+contact.serverError: A apărut o eroare neașteptată. Te rugăm să încerci din nou.
+contact.namePlaceholder: Ex: Maria Popescu
+
+[journal]
+journal.subtitle: Ghid de transformare & introspecție
+journal.title: Jurnalul femeii expat
+journal.tagline: Gânduri și stări ale unei femei ce înflorește departe de rădăcini
+journal.quote1: „Autoarea a creat un instrument care adaugă cu adevărat valoare vieții mele. Completarea acestui ghid se simte ca un ritual – un moment hygge sculptat din agitația zilnică, în care pot avea grijă de mine și îmi pot procesa emoțiile de expat. Pe lângă toate acestea, vine cu un grup uimitor de femei din întreaga lume – o comunitate cu care mă pot conecta la doar un clic distanță. Cel mai bun cadou pe care ți-l poți face 💯”
+journal.quote1Source: (clientă amazon)
+journal.whyTitle: De ce am scris acest jurnal
+journal.why.0: Am plecat din România entuziasmată pentru că mă săturasem să plâng, să trăiesc furie, vină. Am plecat pentru că nu mai puteam să rămân.
+journal.why.1: Dacă și tu ești o femeie care trăiește departe de țara în care s-a format ca om, dar în care nu se mai regăsea acolo, atunci știi despre ce vorbesc.
+journal.why.2: Jurnalul femeii expat nu e un jurnal clasic. Nu e cu inimioare și afirmații motivaționale. E un spațiu terapeutic. Clar, sincer, incomod uneori, dar profund eliberator.
+journal.why.3: Un loc unde te poți așeza în sfârșit cu tine, fără să îți ceri scuze că simți prea mult sau că nu ești suficientă.
+journal.why.4: Conține întrebări care sapă în straturi adânci, exerciții gândite de o femeie psiholog care a plecat, s-a rupt de rădăcini, a plâns de dor și greu și a învățat să se strângă la loc.
+journal.whyPromise: Nu promite vindecare. Promite că nu o să mai simți că ești singura.
+journal.featuresTitle: Ce conține jurnalul?
+journal.features.0: În limba română
+journal.features.1: 52 de teme terapeutice dedicate femeilor expat
+journal.features.2: Întrebări despre emoții, relații, nevoi, dor și identitate
+journal.features.3: Momente de introspecție și prezență cu tine
+journal.features.4: Spațiu pentru recunoștință, reflecție și planuri de bine
+journal.audience: E pentru tine dacă înflorești departe de rădăcini. Un cadou sincer pentru orice femeie româncă expat sau pentru tine însăți.
+journal.quote2: „Autoarea acestui jurnal pune importante întrebări legate de noua viață, identitate și percepția de sine. Jurnalul aprofundează și facilitează o analiză bună a situației actuale. Este un instrument excelent pentru a te regăsi sau pentru a te conecta cu (noul?) sine. Îl recomand cu căldură dacă ai nevoie de un ghid pentru a face ordine în gândurile, sentimentele și viața ta.”
+journal.quote2Author: — Cristina-Maria Amorsen, clientă amazon
+journal.refugeTitle: Un loc de refugiu și ordonare interioară
+journal.refuge.0: Dacă și tu ești femeie expat, știi deja că dincolo de peisaje frumoase și culturi noi, vin la pachet și dorul, fricile, întrebările fără răspuns, emoțiile greu de dus și nevoile pe care le tot amâni. Jurnalul acesta e locul tău de refugiu. Spațiul în care îți poți pune ordine în gânduri, emoții și dorințe, fără mască.
+journal.refuge.1: Nu e doar un jurnal în care să scrii ce-ai făcut azi. E un ghid pe 52 de săptămâni care te invită să te așezi cu tine, să-ți iei o pauză de la to-do list-ul vieții departe de rădăcini și să-ți întrebi sufletul cum se simte. Prin teme săptămânale, întrebări cu sens și momente de introspecție, jurnalul te ajută să îți înțelegi emoțiile, să identifici ce relații te hrănesc și ce te consumă, și să descoperi ce înseamnă „acasă” pentru tine, dincolo de coordonate pe hartă.
+journal.psyQuote: „Citind jurnalul scris de Anca, am realizat cât de mult mi-aș fi dorit un astfel de instrument care să documenteze experiența mea de femeie expat, acum mai bine de 10 ani. Multe din trăirile mele de atunci s-au pierdut, iar când încerc să mi le reamintesc, realizez că percepția mea s-a modificat între timp... Prin acest jurnal, Anca reușește să cartografieze o călătorie extrem de profundă, trasând granițele unei noi identități și desenând reliefuri emoționale de o frumusețe fără margini. La capătul acestei călătorii te vei găsi pe tine, mult mai puternică, mai înțeleaptă și mai conștientă, iar tot ce ai consemnat în acest jurnal să fie cea mai frumoasă poveste de succes: A TA!”
+journal.psyAuthor: Roxana Dumitrașcu – psiholog
+journal.tocTitle: Cuprins
+journal.tocIntroLabel: Intro
+journal.tocIntro: Introducere: Despre jurnal, scopul său și gândurile autoarei
+journal.chapterLabel: Cap
+journal.chapters.0: 1. Identitate și transformare personală
+journal.chapters.1: 2. Viața de expat – adaptare și apartenență
+journal.chapters.2: 3. Relația cu sine
+journal.chapters.3: 4. Relațiile cu ceilalți
+journal.chapters.4: 5. Emoții, frici și vulnerabilități
+journal.chapters.5: 6. Dorul și legătura cu România
+journal.chapters.6: 7. Integrarea culturală
+journal.chapters.7: 8. Resurse, obiceiuri și spații de siguranță
+journal.chapters.8: 9. Reziliență și lecții personale
+journal.chapters.9: 10. Recunoștință și celebrare de sine
+journal.tocOutroLabel: Outro
+journal.tocOutro: Final de jurnal & Reflecții de încheiere – cine sunt azi, după această călătorie?
+journal.buyTitle: Comandă-l acum
+journal.buyText: Alege site-ul Amazon corespunzător țării în care locuiești:
+
+[booking]
+booking.subtitle: Online / Iași
+booking.title: Programează o ședință
+booking.intro: Alege o zi de luni până sâmbătă și un interval disponibil de 50 de minute. Ședințele sunt disponibile între 10:00 și 20:00, ora României (Europe/Bucharest).
+booking.date: Data
+booking.loading: Se încarcă orele disponibile…
+booking.availableTimes: Ore disponibile
+booking.none: Nu sunt ore disponibile în această zi. Te rugăm să alegi altă zi.
+booking.confirm: Trimite cererea
+booking.approvalNote: Cererea ta este verificată de cabinet. Vei primi un email de confirmare și o invitație în calendar după ce este aprobată.
+booking.requested: Cererea ta a fost trimisă. Vei primi un email la {{email}} imediat ce ședința este confirmată.
+booking.myRequests: Cererile tale de programare
+booking.status.Pending: În așteptarea aprobării
+booking.status.Approved: Confirmată
+booking.status.Rejected: Respinsă
+
+[bookingErrors]
+bookingErrors.slotTaken: Acest interval nu mai este disponibil. Te rugăm să alegi altă oră.
+bookingErrors.tooManyPending: Ai deja 3 cereri care așteaptă aprobarea. Te rugăm să aștepți un răspuns înainte de a trimite altele.
+bookingErrors.notConfigured: Programarea online este în curs de configurare. Te rugăm să contactezi direct cabinetul.
+bookingErrors.invalidTime: Alege un interval disponibil între 10:00 și 20:00, ora României, în următoarele 90 de zile.
+bookingErrors.notPending: Această cerere a fost deja procesată.
+bookingErrors.inPast: Ora ședinței a trecut deja. Respinge cererea.
+bookingErrors.calendarBusy: Intervalul este deja ocupat în Google Calendar. Respinge cererea sau eliberează intervalul în calendar.
+bookingErrors.tooManyRequests: Prea multe încercări. Te rugăm să aștepți un minut și să încerci din nou.
+bookingErrors.networkError: Nu ne-am putut conecta la server. Verifică conexiunea și încearcă din nou.
+bookingErrors.generic: A apărut o eroare. Te rugăm să încerci din nou.
+
+[footer]
+footer.tagline: Cabinet Individual de Psihologie
+footer.copyright: Creat cu grijă pentru echilibru interior.
+
+[prices]
+Ședință individuală: 200 RON / ședință (50 min). Ideală pentru începerea procesului terapeutic sau întâlniri ocazionale. Durată: 50 de minute Format fizic sau online Evaluare inițială și plan terapeutic Confidențialitate completă
+Pachet 4 ședințe (abonament): 720 RON / lună (4 ședințe). O opțiune recomandată pentru continuitate și rezultate durabile. 4 ședințe a câte 50 de minute Interval orar săptămânal fix Economisești 10% Materiale de lucru și reflecție incluse Suport prin email între ședințe
+Pachet 8 ședințe: 1360 RON / 2 luni (8 ședințe). Pentru un proces terapeutic profund și stabil pe termen mediu. 8 ședințe a câte 50 de minute Economisești 15% Prioritate la programări Reprogramare cu 24 de ore înainte
+
+[additional public website facts]
+site fact: The public booking page is for registered clients. A booking request is pending until approved by the practice.
+site fact: Public pages: /despre, /servicii, /studii (redirects to Studies within About), /preturi, /contact, /jurnal, /recenzii, and /resurse-gratuite. Booking is at /booking.
+site fact: For direct contact, use the form on /contact. Do not invent a phone number or email address.
+
+[reviews: original Romanian text]
+review.1: Sesiunile cu tine sunt cea mai bună investiție în mine din ultimul an.
+review.2: Mi-am schimbat complet viața, mi-am salvat căsnicia și familia, am redescoperit cine sunt. — A.C.
+review.3: Pentru mine, procesul cu Anca a fost ca momentul acela în care un copil învață să meargă pe bicicletă. La început îți este teamă. Nu ai echilibru. Te uiți în jos, te îndoiești, aproape că vrei să renunți înainte să începi. Anca este acel om care ține bicicleta din spate. Nu îți controlează direcția. Nu pedalează în locul tău. Doar ține ferm, suficient cât să știi că nu vei cădea. Îți spune să te uiți înainte. Să ai încredere. La un moment dat, realizezi că pedalezi singură și ea e acolo, într-un colț, bătând din palme pentru tine ❤️. În ședințe nu am primit soluții rapide sau rețete pentru viață. Am primit ceva mult mai valoros: prezență reală, răbdare, un spațiu sigur în care am putut fi vulnerabilă, uneori dezordonată emoțional, fără să mă simt judecată. Problemele nu dispăreau peste noapte, dar nu mai păreau imposibil de dus, pentru că învățam să îmi țin singură echilibrul. Simt profundă recunoștință și admirație pentru felul în care lucrează și pentru omul care este, pentru delicatețea cu care susține, pentru claritatea cu care oglindește și pentru liniștea pe care o aduce într-un proces atât de fragil. — A.B.
+review.4: Îmi fac foarte bine interacțiunile cu tine. Mă simt mult mai stăpână pe mine și mai hotărâtă în relațiile cu ceilalți. Îmi spun punctul de vedere cu mai mult curaj, fără teama că pierd oamenii din viața mea dacă nu le fac pe plac. — Ș.C.
+review.5: Sunt atât de recunoscătoare că am ocazia să vorbesc cu tine, să fiu ghidată de tine. Pe cont propriu a fost foarte greu. Mă bucur enorm că trec prin acest proces acum și nu mai târziu, când poate ar fi fost prea târziu… chiar n-am suficiente cuvinte să-ți mulțumesc pentru asta. — A.B.
+review.6: Mulțumesc pentru tot sprijinul, empatia, răbdarea și căldura pe care le ai în fiecare interacțiune și ședință. Mulțumesc pentru că nu „trebuie”, pentru răbdarea de a mă lăsa să decid singură când să abordez conștientizările de care am nevoie și pentru ghidarea atât de subtilă, dar atât de importantă. Îmi dai curaj și încredere că pot face asta și fără ajutor, dar că este perfect în regulă să îl cer. Mulțumesc pentru fiecare gând bun și grijă. — A.V.
+review.7: Dacă ești în căutarea unui specialist cu care îți dorești să simți o conexiune pozitivă și confortabilă și care are experiența și expertiza potrivită pentru a aborda nevoile și așteptările tale, Anca este persoana pe care o cauți. Am simțit că ea are încredere în mine și astfel pot și eu să am încredere în ea. M-am simțit motivată și susținută, lucru care a contat enorm. Chiar din primele minute de la prima mea interacțiune cu Anca am simțit că sunt în siguranță, că eu și toate fricile mele ne putem relaxa pentru că ea e omul care o să mă îndrume așa cum am nevoie.
+review.8: Am explorat amintiri și experiențe din trecut care au avut un impact asupra modului în care mă raportam la mine și la lumea din jurul meu. Aceste descoperiri m-au ajutat să înțeleg mai bine motivele din spatele unor reacții emoționale și comportamentale și să identific anumite modele nesănătoase. — I.F.
+review.9: Mulțumesc din suflet pentru răbdare, înțelegere, sprijin și tot suportul emoțional oferit. Fără ghidarea ta nu aș fi reușit să îmi recâștig demnitatea și să ridic capul din pământ. Astăzi, datorită ție, pot să spun că sunt un om integru, mă accept și mă iubesc pe mine. Îți mulțumesc din suflet pentru timpul acordat, exercițiile și sfaturile date; au ajutat și încă ajută în continuare foarte mult. Recomand cu sufletul deschis ședințele cu tine și te pomenesc de fiecare dată când am ocazia, faci mult bine pe unde treci! Mulțumesc mult încă o dată! — P.M.S.
+review.10: Totodată vreau să îți mulțumesc din suflet pentru tot sprijinul, răbdarea și înțelegerea pe care mi le oferi. Fiecare ședință cu tine mă ajută să mă cunosc mai bine și să fac pași reali spre vindecare. Mă simt în siguranță și ascultată în prezența ta, iar asta înseamnă enorm pentru mine. Sunt recunoscătoare pentru empatia și profesionalismul tău și mă bucur că te am alături în acest proces. — E.L.
+
+[free resources: original Romanian titles and descriptions]
+resource.1: Meditație ghidată — Un moment de liniște și reconectare cu tine. — URL: https://drive.google.com/file/d/1fWHRb2YmG-2hOW527iuHSq81N6uNj4od/view?usp=drivesdk
+resource.2: Exercițiu – credințe și imagine de sine — Un exercițiu de explorare a convingerilor și a felului în care te vezi. — URL: https://drive.google.com/file/d/1JYRem3NIpVF4amzID7N6ajJhdy7A6kJw/view?usp=sharing
+resource.3: Checklist – ești într-o relație toxică? — Întrebări de reflecție despre relația în care te afli. — URL: https://drive.google.com/file/d/1qGOBVr4l0-Esjqw3WjAw2pY5rDZYqoH-/view?usp=sharing — Notice: Acesta nu este un instrument de evaluare sau de diagnosticare.
+resource.4: Verifică dacă pot fi psihologul tău — Află mai multe despre potrivirea dintre nevoile tale și felul meu de lucru. — URL: https://www.canva.com/design/DAGlduS_BRo/qgn7SGiXY79toTxBolK2EA/view?utlId=h7db388648b&utm_campaign=designshare&utm_content=DAGlduS_BRo&utm_medium=link2&utm_source=uniquelinks
+resource.5: Verifică aici câte green flags are relația în care te afli — Un material pentru a reflecta la semnele sănătoase din relația ta. — URL: https://docs.google.com/document/d/1FHvXqQowa5WR3qhYAUmgB0UVlDmRomJD/edit?ouid=106534623022613858945&rtpof=true&sd=true&usp=sharing
+resource.6: Minighid gratuit – Primul ajutor pentru anxietate. 5 pași rapizi pentru a te simți în siguranță — Un minighid cu cinci pași pentru momentele în care apare anxietatea. — URL: https://www.canva.com/design/DAGyYMxZyhc/tz2hyyLCId2rse3ImeRfUQ/edit?utm_campaign=designshare&utm_content=DAGyYMxZyhc&utm_medium=link&utm_source=sharebutton
+resource.7: Meditație ghidată Lacul (demo pachet de meditații pentru relaxare, claritate mintală, stare de siguranță, diminuare overthinking) — O meditație demonstrativă pentru relaxare și claritate mintală. — URL: https://drive.google.com/file/d/16v6DSkHPreUG39PjxwNDNI3hs3tyZHtI/view?usp=sharing

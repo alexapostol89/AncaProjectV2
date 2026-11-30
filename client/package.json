@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "vite",
     "translate": "node --env-file-if-exists=.env.local scripts/translate.mjs",
+    "sync:chat-knowledge": "node scripts/sync-chat-knowledge.mjs",
     "i18n:check": "node scripts/translate.mjs --check",
     "build": "npm run i18n:check && tsc -b && vite build",
     "lint": "eslint .",

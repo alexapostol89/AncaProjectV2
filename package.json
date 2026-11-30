@@ -4,6 +4,7 @@
     "@neon/env": "^2.1.3"
   },
   "scripts": {
+    "prebuild": "npm --prefix client run sync:chat-knowledge",
     "build": "npm --prefix client run build && dotnet build server/api/api.csproj"
   }
 }
