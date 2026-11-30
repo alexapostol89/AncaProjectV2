@@ -9,6 +9,8 @@
     "education": "Uddannelse",
     "pricing": "Priser",
     "journal": "Udvandrerkvindens dagbog",
+    "reviews": "Anmeldelser",
+    "freeResources": "Gratis ressourcer",
     "contact": "Kontakt",
     "adminBookings": "Reservationsanmodninger",
     "pendingRequests": "Reservationsanmodninger, der afventer godkendelse: {{count}}",
