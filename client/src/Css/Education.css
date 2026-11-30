@@ -2,6 +2,15 @@
     max-width: 1250px; /* Increased max-width to give more room for 3 cards */
 }
 
+.education-section {
+    margin-top: 4rem;
+    scroll-margin-top: 100px;
+}
+
+.education-section > .page-header {
+    margin-bottom: 2rem;
+}
+
 /* Horizontal Sliding Track Layout */
 .edu-slider-wrapper {
     position: relative;
@@ -158,13 +167,28 @@
 }
 
 @media (max-width: 768px) {
+    .edu-slider-wrapper {
+        margin-bottom: 2rem;
+    }
+
+    .edu-track {
+        flex-direction: column;
+        overflow: visible;
+        padding: 0;
+    }
+
     .slide-card {
-        flex: 0 0 100%; /* Show 1 card on mobile */
+        flex: 0 0 auto;
+        min-width: 0;
     }
-    .edu-slider-btn.prev {
-        left: 0;
+
+    .edu-slider-btn { display: none; }
+
+    .edu-certificate-section {
+        padding: 1.5rem 1rem;
+        border-radius: 18px;
     }
-    .edu-slider-btn.next {
-        right: 0;
-    }
+
+    .edu-certificate-section h2 { font-size: 1.5rem; }
+    .certificate-frame { padding: 0.5rem; }
 }

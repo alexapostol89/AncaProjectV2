@@ -1,9 +1,10 @@
 import { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import { ChevronLeft, ChevronRight, HeartHandshake, Sparkles, Sun, ArrowRight } from 'lucide-react';
+import { CheckCircle2, ChevronLeft, ChevronRight, ShieldCheck, Users, Video } from 'lucide-react';
 import BookingLink from '../components/BookingLink';
 import '../Css/Home.css';
+import '../Css/Services.css';
 
 const slides = [
     'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1920&auto=format&fit=crop',
@@ -26,10 +27,11 @@ export default function Home() {
     const nextSlide = () => setCurrentSlide((prev) => (prev + 1) % slides.length);
 
     const services = [
-        { icon: <HeartHandshake size={28} />, title: t('home.individual'), desc: t('home.individualDesc') },
-        { icon: <Sparkles size={28} />, title: t('home.growth'), desc: t('home.growthDesc') },
-        { icon: <Sun size={28} />, title: t('home.counseling'), desc: t('home.counselingDesc') },
+        { icon: <ShieldCheck size={28} />, title: t('home.individual'), desc: t('home.individualDesc') },
+        { icon: <Users size={28} />, title: t('home.growth'), desc: t('home.growthDesc') },
+        { icon: <Video size={28} />, title: t('home.counseling'), desc: t('home.counselingDesc') },
     ];
+    const detailedServices = t('services.items', { returnObjects: true });
 
     return (
         <div className="page-container">
@@ -91,12 +93,20 @@ export default function Home() {
                 </div>
 
                 <div className="grid-cards">
-                    {services.map((service) => (
-                        <div className="card" key={service.title}>
+                    {services.map((service, index) => (
+                        <div className="card service-card" key={service.title}>
                             <div className="card-icon">{service.icon}</div>
                             <h3>{service.title}</h3>
                             <p>{service.desc}</p>
-                            <Link to="/servicii" className="card-link">{t('home.details')} <ArrowRight size={16} /></Link>
+                            <p>{detailedServices[index].description}</p>
+                            <ul className="service-features">
+                                {detailedServices[index].details.map((detail) => (
+                                    <li key={detail}><CheckCircle2 size={16} color="var(--primary)" /> {detail}</li>
+                                ))}
+                            </ul>
+                            <BookingLink className="btn-primary" style={{ display: 'inline-block', textAlign: 'center', marginTop: '1.5rem' }}>
+                                {t('services.book')}
+                            </BookingLink>
                         </div>
                     ))}
                 </div>

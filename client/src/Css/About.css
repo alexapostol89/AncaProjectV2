@@ -234,3 +234,31 @@
         padding: 2.5rem 1.5rem;
     }
 }
+
+@media (max-width: 600px) {
+    .about-grid {
+        gap: 1.5rem;
+        margin-bottom: 2.5rem;
+    }
+
+    .about-portrait-img {
+        height: min(92vw, 380px);
+        border-radius: 18px;
+    }
+
+    .about-text-card h2 { font-size: 1.65rem; }
+    .values-list { gap: 1rem; }
+    .about-story-section,
+    .about-testimonial-section,
+    .about-offerings-section { margin: 2.5rem 0; }
+
+    .story-card { padding: 1.25rem; }
+    .story-card p { font-size: 0.98rem; }
+    .offerings-grid { grid-template-columns: minmax(0, 1fr); gap: 0.85rem; }
+    .offering-item { padding: 1.2rem; }
+    .about-offerings-section h3 { font-size: 1.55rem; }
+
+    .cta-box { padding: 2rem 1.2rem; border-radius: 18px; }
+    .cta-box h3 { font-size: 1.75rem; }
+    .cta-box p { font-size: 1rem; }
+}

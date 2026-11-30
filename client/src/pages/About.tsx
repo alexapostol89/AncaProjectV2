@@ -1,10 +1,14 @@
+import { useEffect } from 'react';
 import { UserCheck, Compass, Smile } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
+import { useLocation } from 'react-router-dom';
 import BookingLink from '../components/BookingLink';
+import { EducationSection } from './Education';
 import '../Css/About.css';
 
 export default function About() {
     const { t } = useTranslation();
+    const { hash } = useLocation();
     const story = t('about.story', { returnObjects: true });
     const offerings = t('about.offerings', { returnObjects: true });
     const values = [
@@ -12,6 +16,12 @@ export default function About() {
         { icon: <Compass size={20} />, title: t('about.value2'), desc: t('about.value2d') },
         { icon: <Smile size={20} />, title: t('about.value3'), desc: t('about.value3d') },
     ];
+
+    useEffect(() => {
+        if (hash === '#studii') {
+            requestAnimationFrame(() => document.getElementById('studii')?.scrollIntoView({ behavior: 'smooth' }));
+        }
+    }, [hash]);
 
     return (
         <div className="page-content about-page">
@@ -72,6 +82,8 @@ export default function About() {
                     ))}
                 </div>
             </section>
+
+            <EducationSection />
 
             {/* Call to action */}
             <section className="about-cta-section">

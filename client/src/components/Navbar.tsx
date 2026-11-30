@@ -13,10 +13,10 @@ type NavItem = { to: string; key: `nav.${keyof typeof en.nav}`; highlight?: bool
 const publicLinks: NavItem[] = [
     { to: '/', key: 'nav.home' },
     { to: '/despre', key: 'nav.about' },
-    { to: '/servicii', key: 'nav.services' },
-    { to: '/studii', key: 'nav.education' },
     { to: '/preturi', key: 'nav.pricing' },
     { to: '/jurnal', key: 'nav.journal', highlight: true },
+    { to: '/recenzii', key: 'nav.reviews' },
+    { to: '/resurse-gratuite', key: 'nav.freeResources' },
     { to: '/contact', key: 'nav.contact' },
 ];
 

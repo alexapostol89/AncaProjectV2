@@ -12,7 +12,7 @@ const icons = [
     <HeartPulse size={24} />,
 ];
 
-export default function Education() {
+export function EducationSection() {
     const { t } = useTranslation();
     const items = t('education.items', { returnObjects: true });
     const sliderRef = useRef<HTMLDivElement>(null);
@@ -27,7 +27,7 @@ export default function Education() {
     };
 
     return (
-        <div className="page-content education-page">
+        <section className="education-section" id="studii">
             <div className="page-header">
                 <span className="page-subtitle">{t('education.subtitle')}</span>
                 <h1>{t('education.title')}</h1>
@@ -65,6 +65,14 @@ export default function Education() {
                     <img src="/3.jpg" alt={t('education.certificateAlt')} className="full-certificate-img" />
                 </div>
             </div>
+        </section>
+    );
+}
+
+export default function Education() {
+    return (
+        <div className="page-content education-page">
+            <EducationSection />
         </div>
     );
 }

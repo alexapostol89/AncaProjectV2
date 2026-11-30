@@ -242,3 +242,11 @@
         font-size: 1.5rem;
     }
 }
+
+@media (max-width: 600px) {
+    .services-preview { margin: 3rem auto; }
+    .section-header { margin-bottom: 1.75rem; }
+    .section-header h2 { font-size: 1.8rem; }
+    .grid-cards { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+    .card { padding: 1.5rem; }
+}

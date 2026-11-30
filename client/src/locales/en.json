@@ -9,6 +9,8 @@
     "education": "Education",
     "pricing": "Pricing",
     "journal": "Expat Woman’s Journal",
+    "reviews": "Reviews",
+    "freeResources": "Free resources",
     "contact": "Contact",
     "adminBookings": "Booking requests",
     "pendingRequests": "Booking requests waiting for approval: {{count}}",

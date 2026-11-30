@@ -398,6 +398,9 @@ h1, h2, h3, h4, .font-serif {
     align-items: stretch;
     gap: 0;
     padding: 0.5rem 5% 1.25rem;
+    max-height: calc(100dvh - 72px);
+    overflow-y: auto;
+    overscroll-behavior: contain;
     background: var(--bg-cream);
     border-bottom: 1px solid rgba(156, 102, 68, 0.15);
     box-shadow: var(--shadow-lg);
