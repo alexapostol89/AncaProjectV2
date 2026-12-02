@@ -22,8 +22,7 @@
     "login": "Autentificare",
     "logout": "Ieșire",
     "openMenu": "Deschide meniul",
-    "closeMenu": "Închide meniul",
-    "more": "Mai mult"
+    "closeMenu": "Închide meniul"
   },
   "languageSelector": {
     "label": "Selectează limba"

@@ -1,35 +1,26 @@
 import { useLayoutEffect, useRef, useState } from 'react';
 
-/**
- * How the navbar shows its links:
- *  - full:     every link in the row
- *  - priority: the first `visible` links in the row, the rest under a "More" button
- *  - compact:  all links in the ☰ dropdown (phones, tablets)
- */
-export type NavbarLayout = { mode: 'full' | 'priority' | 'compact'; visible: number };
-
-/** Below this many links in the row, the full ☰ menu is clearer than a "More" button. */
-const MIN_VISIBLE = 3;
 /** Breathing room kept between the links and the flags/login area. */
 const SAFETY_MARGIN = 8;
 
 /**
- * Measures instead of guessing with fixed breakpoints, so the login button never gets
- * pushed off the bar, whatever the screen size, browser zoom, Windows scaling,
- * scrollbar or language.
+ * Decides whether the navbar shows all its links in the row or moves them into the ☰
+ * dropdown (compact). It measures instead of guessing with fixed breakpoints, so the
+ * login button never gets pushed off the bar, whatever the screen size, browser zoom,
+ * Windows scaling, scrollbar or language.
  *
- * Every link (and the More button) is also rendered in a hidden measuring list
- * (`measureRef`), so their widths are known even while they are in a dropdown.
+ * Every link is also rendered in a hidden measuring list (`measureRef`), so their widths
+ * are known even while they are in the dropdown.
  * `contentKey` must change when the links or the login area change (role, logged in).
  */
-export function useNavbarLayout(linkCount: number, contentKey: string) {
+export function useNavbarLayout(contentKey: string) {
     const navRef = useRef<HTMLElement>(null);
     const measureRef = useRef<HTMLUListElement>(null);
-    const [state, setState] = useState<{ key: string; layout: NavbarLayout } | null>(null);
+    const [state, setState] = useState<{ key: string; compact: boolean } | null>(null);
     /** Width of the name and of the flags/login area in the row layout (they differ in ☰ mode). */
     const rowWidths = useRef<{ key: string; brand: number; actions: number } | null>(null);
 
-    const layout: NavbarLayout = state?.key === contentKey ? state.layout : { mode: 'full', visible: linkCount };
+    const compact = state?.key === contentKey && state.compact;
 
     useLayoutEffect(() => {
         const nav = navRef.current;
@@ -52,27 +43,11 @@ export function useNavbarLayout(linkCount: number, contentKey: string) {
                 - rowWidths.current.brand - rowWidths.current.actions - 2 * navGap - SAFETY_MARGIN;
 
             const items = Array.from(measure.children) as HTMLElement[];
-            const linkWidths = items.slice(0, linkCount).map((item) => item.offsetWidth);
-            const moreWidth = items[linkCount]?.offsetWidth ?? 0;
             const gap = parseFloat(getComputedStyle(measure).columnGap) || 0;
-            const allLinks = linkWidths.reduce((sum, w) => sum + w, 0) + gap * Math.max(linkCount - 1, 0);
+            const allLinks = items.reduce((sum, item) => sum + item.offsetWidth, 0) + gap * Math.max(items.length - 1, 0);
+            const next = allLinks > available;
 
-            let next: NavbarLayout;
-            if (allLinks <= available) {
-                next = { mode: 'full', visible: linkCount };
-            } else {
-                let used = moreWidth;
-                let visible = 0;
-                while (visible < linkCount && used + gap + linkWidths[visible] <= available) {
-                    used += gap + linkWidths[visible];
-                    visible++;
-                }
-                next = visible >= MIN_VISIBLE ? { mode: 'priority', visible } : { mode: 'compact', visible: 0 };
-            }
-
-            setState((prev) => prev?.key === contentKey && prev.layout.mode === next.mode && prev.layout.visible === next.visible
-                ? prev
-                : { key: contentKey, layout: next });
+            setState((prev) => (prev?.key === contentKey && prev.compact === next ? prev : { key: contentKey, compact: next }));
         };
 
         // Fires once right away, then whenever the bar or any part of it changes size
@@ -83,7 +58,7 @@ export function useNavbarLayout(linkCount: number, contentKey: string) {
         for (const part of Array.from(nav.children)) observer.observe(part);
         document.fonts?.ready.then(check);
         return () => observer.disconnect();
-    }, [contentKey, linkCount]);
+    }, [contentKey]);
 
-    return { navRef, measureRef, layout };
+    return { navRef, measureRef, compact };
 }

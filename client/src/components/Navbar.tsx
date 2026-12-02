@@ -1,5 +1,5 @@
-import { useEffect, useRef, useState } from 'react';
-import { NavLink, useLocation } from 'react-router-dom';
+import { useState } from 'react';
+import { NavLink } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { LogIn, LogOut, Menu, UserRound, X } from 'lucide-react';
 import { useAuth } from '../context/useAuth';
@@ -28,44 +28,20 @@ const adminLinks: NavItem[] = [
     { to: '/admin/calendar', key: 'nav.adminCalendar' },
 ];
 
-const isCurrent = (to: string, pathname: string) => (to === '/' ? pathname === '/' : pathname.startsWith(to));
-
 /**
- * Top bar. As many links as fit are shown in the row; the rest go under a "More" button,
- * and when only a couple would fit, all links move into the ☰ dropdown. Measured live
- * (see useNavbarLayout), so the login button always stays visible.
+ * Top bar. All links in a row when they fit; otherwise they move into the ☰ dropdown.
+ * Measured live (see useNavbarLayout), so the login button always stays visible.
  */
 export default function Navbar() {
     const { t } = useTranslation();
     const { user, logout } = useAuth();
-    const { pathname } = useLocation();
     const [menuOpen, setMenuOpen] = useState(false);
-    const [moreOpen, setMoreOpen] = useState(false);
-    const moreRef = useRef<HTMLLIElement>(null);
-    const closeMenu = () => { setMenuOpen(false); setMoreOpen(false); };
+    const closeMenu = () => setMenuOpen(false);
     const isAdmin = user?.role === 'Admin';
     const links = isAdmin ? adminLinks : publicLinks;
     const pendingBookings = usePendingBookings();
     const pendingLabel = t('nav.pendingRequests', { count: pendingBookings });
-    const { navRef, measureRef, layout } = useNavbarLayout(links.length, user ? user.role : 'guest');
-
-    const inRow = layout.mode === 'priority' ? links.slice(0, layout.visible) : links;
-    const inMore = layout.mode === 'priority' ? links.slice(layout.visible) : [];
-    const moreIsActive = inMore.some((link) => isCurrent(link.to, pathname));
-    const moreHasBadge = inMore.some((link) => link.badge) && pendingBookings > 0;
-
-    // Close the "More" dropdown on a click outside it or on Escape.
-    useEffect(() => {
-        if (!moreOpen) return;
-        const onClick = (e: MouseEvent) => { if (!moreRef.current?.contains(e.target as Node)) setMoreOpen(false); };
-        const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') setMoreOpen(false); };
-        document.addEventListener('mousedown', onClick);
-        document.addEventListener('keydown', onKey);
-        return () => {
-            document.removeEventListener('mousedown', onClick);
-            document.removeEventListener('keydown', onKey);
-        };
-    }, [moreOpen]);
+    const { navRef, measureRef, compact } = useNavbarLayout(user ? user.role : 'guest');
 
     const renderLink = (link: NavItem) => (
         <li key={link.to}>
@@ -86,7 +62,7 @@ export default function Navbar() {
 
     return (
         <>
-            <nav ref={navRef} className={`navbar${layout.mode === 'compact' ? ' navbar-compact' : ''}`}>
+            <nav ref={navRef} className={`navbar${compact ? ' navbar-compact' : ''}`}>
                 <NavLink to={isAdmin ? '/admin/calendar' : '/'} className="nav-brand" onClick={closeMenu}>
                     <div className="brand-logo">Ψ</div>
                     <div>
@@ -96,24 +72,7 @@ export default function Navbar() {
                 </NavLink>
 
                 <ul id="main-menu" className={`nav-links ${menuOpen ? 'open' : ''}`}>
-                    {inRow.map(renderLink)}
-                    {inMore.length > 0 && (
-                        <li className="nav-more" ref={moreRef}>
-                            <button
-                                type="button"
-                                className={`nav-more-button${moreIsActive ? ' active-link' : ''}`}
-                                onClick={() => setMoreOpen((open) => !open)}
-                                aria-expanded={moreOpen}
-                                aria-haspopup="true"
-                                aria-controls="nav-more-menu"
-                                title={moreHasBadge ? pendingLabel : undefined}
-                            >
-                                <StableLabel k="nav.more" /> <Menu size={16} aria-hidden="true" />
-                                {moreHasBadge && <span className="nav-link-badge" aria-hidden="true">{pendingBookings > 99 ? '99+' : pendingBookings}</span>}
-                            </button>
-                            {moreOpen && <ul id="nav-more-menu" className="nav-more-menu">{inMore.map(renderLink)}</ul>}
-                        </li>
-                    )}
+                    {links.map(renderLink)}
                     {/* On phones the language flags live inside the menu (no room in the bar). */}
                     <li className="menu-language">
                         <LanguageSelector />
@@ -157,12 +116,11 @@ export default function Navbar() {
                 </div>
             </nav>
 
-            {/* Invisible copy of every link and the More button, only used to measure their widths. */}
+            {/* Invisible copy of every link, only used to measure their widths. */}
             <ul className="nav-links nav-measure" ref={measureRef} aria-hidden="true">
                 {links.map((link) => (
                     <li key={link.to}><a className={link.highlight ? 'btn-nav' : undefined}><StableLabel k={link.key} /></a></li>
                 ))}
-                <li><span className="nav-more-button"><StableLabel k="nav.more" /> <Menu size={16} /></span></li>
             </ul>
         </>
     );

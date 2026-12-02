@@ -62,7 +62,7 @@ h1, h2, h3, h4, .font-serif {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 1.5rem;
+  gap: 1rem;
   padding: 1rem 5%;
   background: rgba(250, 247, 242, 0.92);
   backdrop-filter: blur(12px);
@@ -107,21 +107,21 @@ h1, h2, h3, h4, .font-serif {
 .nav-links {
   display: flex;
   list-style: none;
-  gap: 1.25rem;
+  gap: 0.9rem;
   align-items: center;
 }
 
 .language-selector {
   display: flex;
   align-items: center;
-  gap: 0.35rem;
+  gap: 0.25rem;
 }
 
 .language-option {
   border: 1px solid rgba(156, 102, 68, 0.24);
   background: rgba(255, 255, 255, 0.72);
   border-radius: 999px;
-  padding: 0.3rem 0.48rem;
+  padding: 0.28rem 0.4rem;
   display: inline-flex;
   align-items: center;
   gap: 0.25rem;
@@ -179,7 +179,7 @@ h1, h2, h3, h4, .font-serif {
 .btn-nav {
   background: var(--primary);
   color: #fff !important;
-  padding: 0.6rem 1.4rem;
+  padding: 0.5rem 1.1rem;
   border-radius: 30px;
 }
 
@@ -196,9 +196,9 @@ h1, h2, h3, h4, .font-serif {
 .nav-actions {
   display: flex;
   align-items: center;
-  gap: 0.9rem;
+  gap: 0.6rem;
   /* thin divider so the last link (Contact) doesn't run into the flags */
-  padding-left: 1.5rem;
+  padding-left: 1rem;
   border-left: 1px solid rgba(156, 102, 68, 0.2);
 }
 
@@ -225,7 +225,7 @@ h1, h2, h3, h4, .font-serif {
   border: 1px solid var(--primary);
   background: transparent;
   color: var(--primary);
-  padding: 0.45rem 1rem;
+  padding: 0.45rem 0.85rem;
   border-radius: 30px;
   font: inherit;
   font-size: 0.85rem;
@@ -413,9 +413,9 @@ h1, h2, h3, h4, .font-serif {
    Also 1800–2100px: those screens are zoomed 115%, so they have about as much room as a laptop. */
 @media (max-width: 1440px), (min-width: 1800px) and (max-width: 2100px) {
   .brand-title { display: none; }
-  .navbar { gap: 1rem; }
-  .nav-links { gap: 1rem; }
-  .nav-actions { padding-left: 1rem; }
+  .navbar { gap: 0.75rem; }
+  .nav-links { gap: 0.7rem; }
+  .nav-actions { padding-left: 0.75rem; }
 }
 
 @media (max-width: 1200px) {
@@ -578,54 +578,3 @@ html { zoom: var(--page-zoom); }
   pointer-events: none;
   z-index: -1;
 }
-
-/* "More" button: the links that don't fit in the row (see Navbar.tsx). */
-.nav-more { position: relative; }
-
-.nav-more-button {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.35rem;
-  padding: 0;
-  border: 0;
-  background: none;
-  font: inherit;
-  font-size: 0.88rem;
-  font-weight: 500;
-  color: var(--text-dark);
-  white-space: nowrap;
-  cursor: pointer;
-  transition: var(--transition);
-}
-
-.nav-more-button:hover,
-.nav-more-button.active-link,
-.nav-more-button[aria-expanded="true"] { color: var(--primary); }
-
-.nav-more-menu {
-  position: absolute;
-  top: calc(100% + 1rem);
-  right: 0;
-  z-index: 10;
-  display: grid;
-  gap: 0.15rem;
-  min-width: 210px;
-  margin: 0;
-  padding: 0.5rem;
-  list-style: none;
-  background: var(--bg-cream);
-  border: 1px solid rgba(156, 102, 68, 0.15);
-  border-radius: 14px;
-  box-shadow: var(--shadow-lg);
-}
-
-.nav-more-menu a {
-  display: block;
-  padding: 0.6rem 0.85rem;
-  border-radius: 10px;
-}
-
-.nav-more-menu a:hover { background: var(--accent-soft); }
-.nav-more-menu a.active-link::after { display: none; }
-.nav-more-menu a.btn-nav { text-align: center; margin-top: 0.25rem; }
-.nav-more-menu .stable-label { justify-items: start; }
