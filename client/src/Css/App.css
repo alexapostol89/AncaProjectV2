@@ -359,6 +359,16 @@ h1, h2, h3, h4, .font-serif {
   color: #8C827B;
 }
 
+.footer-privacy {
+  display: inline-block;
+  margin-top: 0.6rem;
+  color: #8C827B;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.footer-privacy:hover { color: var(--primary); }
+
 .heart-icon {
   color: var(--primary);
   display: inline;
@@ -391,24 +401,21 @@ h1, h2, h3, h4, .font-serif {
 .brand-name { white-space: nowrap; }
 
 /* Below ~2200px there's no room for every extra at once (screens ≥1800px are also
-   zoomed 115%), so the language codes and the login/logout text give way. */
+   zoomed 115%), so the language codes and the user's first name give way.
+   The Log in / Log out text always stays (except on phones, see below). */
 @media (max-width: 2200px) {
   .navbar { padding-left: 3%; padding-right: 3%; }
   .language-code { display: none; }
-  .nav-action-label { display: none; }
   .nav-user-name { display: none; }
-  .btn-nav-outline { padding: 0.45rem 0.6rem; }
 }
 
-/* Laptop: less room → login/logout show only their icon. */
-@media (max-width: 1440px) {
+/* Laptop: less room → the subtitle under the name hides and gaps get smaller.
+   Also 1800–2100px: those screens are zoomed 115%, so they have about as much room as a laptop. */
+@media (max-width: 1440px), (min-width: 1800px) and (max-width: 2100px) {
   .brand-title { display: none; }
   .navbar { gap: 1rem; }
   .nav-links { gap: 1rem; }
   .nav-actions { padding-left: 1rem; }
-  .nav-user-name { display: none; }
-  .nav-action-label { display: none; }
-  .btn-nav-outline { padding: 0.45rem 0.6rem; }
 }
 
 @media (max-width: 1200px) {
@@ -416,7 +423,7 @@ h1, h2, h3, h4, .font-serif {
 }
 
 /* Tablet & small laptop: links move into a dropdown opened by the ☰ button. */
-@media (max-width: 1366px) {
+@media (max-width: 1439px) {
   .brand-title { display: block; }
   .menu-toggle { display: inline-flex; }
   .nav-actions { padding-left: 0; border-left: none; }
@@ -458,16 +465,26 @@ h1, h2, h3, h4, .font-serif {
   }
 }
 
+/* Small tablet: the subtitle under the name would push the ☰ button off the bar. */
+@media (max-width: 900px) {
+  .brand-title { display: none; }
+}
+
 /* Phone: compact bar (logo, name, login, ☰); language flags move into the menu. */
 @media (max-width: 600px) {
   .navbar { padding: 0.75rem 1rem; gap: 0.5rem; }
-  .nav-brand { gap: 8px; min-width: 0; }
+  /* on phones the name may wrap/shrink so the login and ☰ buttons always fit */
+  .nav-brand { gap: 8px; min-width: 0; flex-shrink: 1; }
+  .brand-name { white-space: normal; }
   .brand-logo { width: 34px; height: 34px; flex-shrink: 0; }
   .brand-name { font-size: 0.95rem; line-height: 1.25; }
   .brand-title { display: none; }
   .nav-actions { gap: 0.5rem; }
   .bar-language { display: none; }
   .menu-language { display: block; padding-top: 1rem; }
+  /* no room for the Log in / Log out text next to the name on phones: icon only */
+  .nav-action-label { display: none; }
+  .btn-nav-outline { padding: 0.45rem 0.6rem; }
   .language-code { display: inline; }
   .page-content { margin-top: 100px; }
   .page-header { margin-bottom: 2.5rem; }
@@ -549,6 +566,6 @@ html { zoom: var(--page-zoom); }
 .brand-title .stable-label { justify-items: start; }
 
 /* In the ☰ dropdown the links are stacked, so keep them left-aligned. */
-@media (max-width: 1366px) {
+@media (max-width: 1439px) {
   .nav-links .stable-label { justify-items: start; }
 }

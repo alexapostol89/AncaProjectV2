@@ -18,6 +18,7 @@ const pageTitleKeys = {
     '/admin/calendar': 'adminCalendar.title',
     '/autentificare': 'auth.loginTitle',
     '/inregistrare': 'auth.registerTitle',
+    '/confidentialitate': 'privacy.title',
 } as const;
 
 /** Keeps the browser tab title in the current language: "Reviews — Anca Alexandra Berbunschi". */

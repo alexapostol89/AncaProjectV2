@@ -29,7 +29,7 @@ const adminLinks: NavItem[] = [
 
 /**
  * Top bar. Desktop: links in a row. Tablet/phone: links move into a dropdown
- * opened with the ☰ button (see the 1366px / 600px media queries in App.css).
+ * opened with the ☰ button (see the 1439px / 600px media queries in App.css).
  */
 export default function Navbar() {
     const { t } = useTranslation();

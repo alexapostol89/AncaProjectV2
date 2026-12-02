@@ -1,5 +1,5 @@
 Public website content (language: ro)
-This is the complete text and factual content for the public Home, About, Services, Education, Pricing, Contact, Journal, Booking, Booking Errors, and Footer sections.
+This is the complete text and factual content for the public Home, About, Services, Education, Pricing, Contact, Journal, Booking, Booking Errors, Footer, and Privacy policy (GDPR) sections.
 Use these facts to answer the visitor. Search across all relevant sections before deciding information is missing.
 
 [home]
@@ -233,6 +233,58 @@ bookingErrors.generic: A apărut o eroare. Te rugăm să încerci din nou.
 [footer]
 footer.tagline: Cabinet Individual de Psihologie
 footer.copyright: Creat cu grijă pentru echilibru interior.
+footer.privacy: Politica de confidențialitate (GDPR)
+
+[privacy]
+privacy.subtitle: GDPR
+privacy.title: Politica de confidențialitate
+privacy.updated: Ultima actualizare: 2 decembrie 2026
+privacy.intro: Confidențialitatea ta contează, mai ales atunci când cauți sprijin psihologic. Această pagină explică, pe înțelesul tuturor, ce date personale colectează acest site, de ce, cine ajută la prelucrarea lor și ce drepturi ai conform Regulamentului general privind protecția datelor (GDPR).
+privacy.sections.0.title: 1. Cine este responsabil de datele tale
+privacy.sections.0.body: Operatorul de date este Anca Alexandra Berbunschi, psiholog și psihoterapeut integrativ (Cabinet Individual de Psihologie, Iași, România).
+Pentru orice întrebare despre datele tale personale, scrie la [psihologancaalexandra@gmail.com](mailto:psihologancaalexandra@gmail.com) sau folosește [pagina de contact](/contact).
+privacy.sections.1.title: 2. Ce date colectăm
+privacy.sections.1.body: - **Contul:** numele, adresa de email și parola. Parola este păstrată doar sub formă criptată (hash), niciodată în clar. Păstrăm și data creării contului și data ultimei autentificări.
+- **Cererile de programare:** data și ora alese, statusul cererii și, dacă o cerere este respinsă, motivul. Când o ședință este aprobată, ea este adăugată în Google Calendar-ul cabinetului cu numele și emailul tău, iar tu primești o invitație cu un link Google Meet.
+- **Formularul de contact:** numele, emailul, numărul de telefon (opțional), tipul de ședință care te interesează și mesajul tău. Mesajul este trimis prin email cabinetului și nu este păstrat pe site.
+- **Asistentul de chat:** întrebările tale sunt trimise serviciului de inteligență artificială Gemini de la Google pentru a genera un răspuns. Site-ul nu salvează conversațiile; ele rămân doar în browserul tău până închizi fila sau începi o conversație nouă.
+- **Date tehnice:** adresa IP și detalii de bază despre cereri, folosite pentru securitate (de exemplu pentru a limita abuzul formularelor) și păstrate în jurnale de server pe termen scurt.
+Site-ul nu cere informații despre sănătate. Te rugăm să nu împărtășești detalii despre sănătatea ta în formulare sau în chat; acestea își au locul în ședințe.
+privacy.sections.2.title: 3. De ce folosim datele tale și pe ce temei legal
+privacy.sections.2.body: - **Pentru a oferi serviciul pe care îl soliciți** (art. 6 alin. (1) lit. b) GDPR, contract): crearea și administrarea contului, gestionarea cererilor de programare și trimiterea de emailuri și invitații în calendar legate de acestea.
+- **Interes legitim** (art. 6 alin. (1) lit. f) GDPR): răspunsul la mesajele de contact, răspunsul la întrebări prin asistentul de chat și menținerea securității site-ului.
+Nu vindem datele tale, nu le folosim pentru publicitate și nu luăm decizii automate despre tine.
+privacy.sections.3.title: 4. Cine prelucrează date în numele nostru
+privacy.sections.3.body: Folosim câțiva furnizori de încredere, fiecare doar pentru ce este necesar funcționării site-ului:
+- **Fly.io** – găzduirea site-ului (servere în Frankfurt, Germania)
+- **Neon** – baza de date (Amazon Web Services, Frankfurt, Germania)
+- **Google** – Calendar și Meet pentru ședințe, Gmail pentru email, Gemini pentru asistentul de chat și Google Fonts pentru fonturile site-ului
+- **Resend** – trimiterea emailurilor de pe site
+Unele dintre aceste companii au sediul în Statele Unite. Orice transfer de date în afara Spațiului Economic European este protejat prin Cadrul UE–SUA privind protecția datelor sau prin Clauzele contractuale standard ale Comisiei Europene.
+privacy.sections.4.title: 5. Cât timp păstrăm datele tale
+privacy.sections.4.body: - **Contul și cererile de programare:** până când îți ștergi contul. Ștergerea elimină definitiv contul și cererile tale de programare.
+- **Mesajele de contact:** în emailul cabinetului, cât timp este necesar pentru a-ți răspunde și pentru a da curs discuției.
+- **Conversațiile din chat:** nu sunt păstrate de site; sunt șterse din browserul tău când închizi fila sau începi o conversație nouă.
+- **Jurnalele de server:** pentru o perioadă scurtă, doar pentru securitate și depanare.
+privacy.sections.5.title: 6. Drepturile tale
+privacy.sections.5.body: Conform GDPR, ai dreptul:
+- să accesezi datele personale pe care le deținem despre tine
+- să ceri corectarea datelor incorecte
+- să ceri ștergerea datelor
+- să restricționezi modul în care le folosim sau să te opui acestuia
+- să primești datele într-un format portabil
+Îți poți modifica numele și parola și îți poți șterge singur(ă) contul din [pagina de profil](/profil). Pentru orice altceva, scrie la [psihologancaalexandra@gmail.com](mailto:psihologancaalexandra@gmail.com). Răspundem în cel mult o lună.
+Dacă ai impresia că datele tale nu sunt tratate corect, poți depune o plângere la Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal (ANSPDCP, https://www.dataprotection.ro) sau la autoritatea din țara ta, de exemplu Datatilsynet în Danemarca.
+privacy.sections.6.title: 7. Cookie-uri și stocarea în browser
+privacy.sections.6.body: Acest site nu folosește cookie-uri, instrumente de analiză sau trackere de publicitate. Păstrează în spațiul de stocare al browserului doar ce îi este necesar pentru a funcționa:
+- sesiunea de autentificare (cel mult 8 ore)
+- limba aleasă
+- conversația din chat (până închizi fila)
+Deoarece această stocare este strict necesară, nu este nevoie de un banner de consimțământ. La încărcarea paginii, browserul descarcă și fonturile de la Google Fonts, așa că Google primește adresa ta IP.
+privacy.sections.7.title: 8. Securitate
+privacy.sections.7.body: Tot traficul către site este criptat (HTTPS), parolele sunt păstrate doar sub formă criptată (hash), iar zona de administrare este accesibilă doar cabinetului.
+privacy.sections.8.title: 9. Modificări ale acestei politici
+privacy.sections.8.body: Dacă schimbăm modul în care prelucrăm datele personale, vom actualiza această pagină și data din partea de sus.
 
 [prices]
 Ședință individuală: 200 RON / ședință (50 min). Ideală pentru începerea procesului terapeutic sau întâlniri ocazionale. Durată: 50 de minute Format fizic sau online Evaluare inițială și plan terapeutic Confidențialitate completă

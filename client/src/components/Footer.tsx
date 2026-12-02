@@ -36,6 +36,7 @@ export default function Footer() {
 
             <div className="footer-bottom">
                 <p>© {new Date().getFullYear()} Anca Alexandra Berbunschi. {t('footer.copyright')} <Heart size={14} className="heart-icon" /></p>
+                <Link to="/confidentialitate" className="footer-privacy">{t('footer.privacy')}</Link>
             </div>
         </footer>
     );

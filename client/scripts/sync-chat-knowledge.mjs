@@ -3,7 +3,7 @@ import path from 'node:path';
 
 const localesDir = path.resolve(import.meta.dirname, '../src/locales');
 const outputDir = path.resolve(import.meta.dirname, '../../server/api/WebsiteKnowledge');
-const sections = ['home', 'about', 'services', 'education', 'pricing', 'contact', 'journal', 'booking', 'bookingErrors', 'footer'];
+const sections = ['home', 'about', 'services', 'education', 'pricing', 'contact', 'journal', 'booking', 'bookingErrors', 'footer', 'privacy'];
 
 function flatten(value, prefix, lines) {
     if (typeof value === 'string') {
@@ -28,7 +28,7 @@ for (const language of ['en', 'ro', 'da']) {
     const locale = JSON.parse(fs.readFileSync(path.join(localesDir, `${language}.json`), 'utf8'));
     const lines = [
         `Public website content (language: ${language})`,
-        'This is the complete text and factual content for the public Home, About, Services, Education, Pricing, Contact, Journal, Booking, Booking Errors, and Footer sections.',
+        'This is the complete text and factual content for the public Home, About, Services, Education, Pricing, Contact, Journal, Booking, Booking Errors, Footer, and Privacy policy (GDPR) sections.',
         'Use these facts to answer the visitor. Search across all relevant sections before deciding information is missing.',
         '',
     ];

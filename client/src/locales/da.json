@@ -450,7 +450,8 @@
   },
   "footer": {
     "tagline": "Privat psykologpraksis",
-    "copyright": "Skabt med omtanke for indre balance."
+    "copyright": "Skabt med omtanke for indre balance.",
+    "privacy": "Privatlivspolitik (GDPR)"
   },
   "chat": {
     "open": "Spørg mig",
@@ -527,6 +528,50 @@
       {
         "title": "Guidet meditation „Søen“ (demo af en meditationspakke til afslapning, mental klarhed, tryghed og mindre overtænkning)",
         "description": "En demo-meditation til afslapning og mental klarhed."
+      }
+    ]
+  },
+  "privacy": {
+    "subtitle": "GDPR",
+    "title": "Privatlivspolitik",
+    "updated": "Senest opdateret: 2. december 2026",
+    "intro": "Dit privatliv er vigtigt, især når du søger psykologisk støtte. Denne side forklarer i et enkelt sprog, hvilke personoplysninger hjemmesiden indsamler, hvorfor, hvem der hjælper med at behandle dem, og hvilke rettigheder du har efter EU's databeskyttelsesforordning (GDPR).",
+    "sections": [
+      {
+        "title": "1. Hvem er ansvarlig for dine oplysninger",
+        "body": "Dataansvarlig er Anca Alexandra Berbunschi, psykolog og integrativ psykoterapeut (Cabinet Individual de Psihologie, Iași, Rumænien).\nHar du spørgsmål om dine personoplysninger, så skriv til [psihologancaalexandra@gmail.com](mailto:psihologancaalexandra@gmail.com) eller brug [kontaktsiden](/contact)."
+      },
+      {
+        "title": "2. Hvilke oplysninger vi indsamler",
+        "body": "- **Konto:** dit navn, din e-mailadresse og din adgangskode. Adgangskoden gemmes kun som en sikker hash, aldrig i læsbar form. Vi gemmer også, hvornår kontoen blev oprettet, og hvornår du sidst loggede ind.\n- **Anmodninger om sessioner:** den dato og det tidspunkt, du vælger, anmodningens status og, hvis en anmodning afvises, den angivne begrundelse. Når en session godkendes, føjes den til klinikkens Google Kalender med dit navn og din e-mail, og du modtager en invitation med et Google Meet-link.\n- **Kontaktformular:** dit navn, din e-mail, dit telefonnummer (valgfrit), den type session, du er interesseret i, og din besked. Beskeden sendes til klinikken via e-mail og gemmes ikke på hjemmesiden.\n- **Chatassistent:** dine spørgsmål sendes til Googles AI-tjeneste Gemini for at lave et svar. Hjemmesiden gemmer ikke samtaler; de findes kun i din browser, indtil du lukker fanen eller starter en ny samtale.\n- **Tekniske oplysninger:** din IP-adresse og grundlæggende oplysninger om forespørgsler, som bruges af sikkerhedshensyn (fx for at begrænse misbrug af formularerne) og gemmes i kortvarige serverlogfiler.\nHjemmesiden beder ikke om helbredsoplysninger. Del venligst ikke oplysninger om dit helbred i formularerne eller i chatten; de hører hjemme i dine sessioner."
+      },
+      {
+        "title": "3. Hvorfor vi bruger dine oplysninger, og på hvilket retsgrundlag",
+        "body": "- **For at levere den service, du beder om** (art. 6, stk. 1, litra b, GDPR, aftale): oprettelse og administration af din konto, håndtering af anmodninger om sessioner og afsendelse af e-mails og kalenderinvitationer om dem.\n- **Legitim interesse** (art. 6, stk. 1, litra f, GDPR): svar på beskeder via kontaktformularen, svar på spørgsmål via chatassistenten og sikkerhed på hjemmesiden.\nVi sælger ikke dine oplysninger, bruger dem ikke til reklame og træffer ikke automatiske afgørelser om dig."
+      },
+      {
+        "title": "4. Hvem behandler oplysninger på vores vegne",
+        "body": "Vi bruger nogle få pålidelige leverandører, hver kun til det, der er nødvendigt for at drive hjemmesiden:\n- **Fly.io** – hosting af hjemmesiden (servere i Frankfurt, Tyskland)\n- **Neon** – database (Amazon Web Services, Frankfurt, Tyskland)\n- **Google** – Kalender og Meet til sessioner, Gmail til e-mail, Gemini til chatassistenten og Google Fonts til hjemmesidens skrifttyper\n- **Resend** – afsendelse af e-mails fra hjemmesiden\nNogle af disse virksomheder har hjemsted i USA. Enhver overførsel af oplysninger uden for Det Europæiske Økonomiske Samarbejdsområde er beskyttet af EU-US Data Privacy Framework eller af Europa-Kommissionens standardkontraktbestemmelser."
+      },
+      {
+        "title": "5. Hvor længe vi opbevarer dine oplysninger",
+        "body": "- **Konto og anmodninger om sessioner:** indtil du sletter din konto. Sletning fjerner permanent din konto og dine anmodninger.\n- **Beskeder via kontaktformularen:** i klinikkens e-mail, så længe det er nødvendigt for at svare dig og følge op.\n- **Chatsamtaler:** gemmes ikke af hjemmesiden; de fjernes fra din browser, når du lukker fanen eller starter en ny samtale.\n- **Serverlogfiler:** i en kort periode, kun af hensyn til sikkerhed og fejlfinding."
+      },
+      {
+        "title": "6. Dine rettigheder",
+        "body": "Efter GDPR har du ret til at:\n- få indsigt i de personoplysninger, vi har om dig\n- få forkerte oplysninger rettet\n- få dine oplysninger slettet\n- begrænse eller gøre indsigelse mod vores brug af dem\n- modtage dine oplysninger i et overførbart format\nDu kan selv ændre dit navn og din adgangskode og slette din konto på din [profilside](/profil). For alt andet kan du skrive til [psihologancaalexandra@gmail.com](mailto:psihologancaalexandra@gmail.com). Vi svarer inden for en måned.\nHvis du mener, at dine oplysninger ikke behandles korrekt, kan du klage til den rumænske databeskyttelsesmyndighed ANSPDCP (https://www.dataprotection.ro) eller til myndigheden i dit eget land, fx Datatilsynet i Danmark."
+      },
+      {
+        "title": "7. Cookies og lagring i din browser",
+        "body": "Hjemmesiden bruger ikke cookies, analyseværktøjer eller reklamesporing. Den gemmer kun det, den har brug for for at fungere, i din browsers lager:\n- din login-session (i op til 8 timer)\n- dit valg af sprog\n- din chatsamtale (indtil du lukker fanen)\nDa denne lagring er strengt nødvendig, kræves der ikke et samtykkebanner. Når siden indlæses, henter din browser også skrifttyperne fra Google Fonts, så Google modtager din IP-adresse."
+      },
+      {
+        "title": "8. Sikkerhed",
+        "body": "Al trafik til hjemmesiden er krypteret (HTTPS), adgangskoder gemmes kun som sikre hashes, og kun klinikken har adgang til administrationsområdet."
+      },
+      {
+        "title": "9. Ændringer af denne politik",
+        "body": "Hvis vi ændrer den måde, vi behandler personoplysninger på, opdaterer vi denne side og datoen øverst."
       }
     ]
   }

@@ -1,5 +1,5 @@
 Public website content (language: en)
-This is the complete text and factual content for the public Home, About, Services, Education, Pricing, Contact, Journal, Booking, Booking Errors, and Footer sections.
+This is the complete text and factual content for the public Home, About, Services, Education, Pricing, Contact, Journal, Booking, Booking Errors, Footer, and Privacy policy (GDPR) sections.
 Use these facts to answer the visitor. Search across all relevant sections before deciding information is missing.
 
 [home]
@@ -233,6 +233,58 @@ bookingErrors.generic: Something went wrong. Please try again.
 [footer]
 footer.tagline: Private Psychology Practice
 footer.copyright: Made with care for inner balance.
+footer.privacy: Privacy policy (GDPR)
+
+[privacy]
+privacy.subtitle: GDPR
+privacy.title: Privacy policy
+privacy.updated: Last updated: 2 December 2026
+privacy.intro: Your privacy matters, especially when you are looking for psychological support. This page explains, in plain language, what personal data this website collects, why, who helps process it, and what rights you have under the EU General Data Protection Regulation (GDPR).
+privacy.sections.0.title: 1. Who is responsible for your data
+privacy.sections.0.body: The data controller is Anca Alexandra Berbunschi, psychologist and integrative psychotherapist (Cabinet Individual de Psihologie, Iași, Romania).
+For any question about your personal data, write to [psihologancaalexandra@gmail.com](mailto:psihologancaalexandra@gmail.com) or use the [contact page](/contact).
+privacy.sections.1.title: 2. What data we collect
+privacy.sections.1.body: - **Account:** your name, email address and password. The password is stored only as a secure hash, never in readable form. We also store when the account was created and when you last logged in.
+- **Session requests:** the date and time you choose, the status of the request and, if a request is declined, the reason given. When a session is approved, it is added to the practice's Google Calendar with your name and email, and you receive an invitation with a Google Meet link.
+- **Contact form:** your name, email, phone number (optional), the type of session you are interested in and your message. The message is sent by email to the practice and is not stored on the website.
+- **Chat assistant:** your questions are sent to Google's Gemini AI service to generate an answer. The website does not save conversations; they stay only in your browser until you close the tab or start a new conversation.
+- **Technical data:** your IP address and basic request details, used for security (for example to limit abuse of the forms) and kept in short-lived server logs.
+The website does not ask for health information. Please do not share details about your health in the forms or in the chat; these belong in your sessions.
+privacy.sections.2.title: 3. Why we use your data and on what legal basis
+privacy.sections.2.body: - **To provide the service you ask for** (Art. 6(1)(b) GDPR, contract): creating and managing your account, handling session requests and sending you emails and calendar invitations about them.
+- **Legitimate interest** (Art. 6(1)(f) GDPR): answering contact messages, answering questions through the chat assistant, and keeping the website secure.
+We do not sell your data, use it for advertising or make automated decisions about you.
+privacy.sections.3.title: 4. Who processes data on our behalf
+privacy.sections.3.body: We use a few trusted providers, each only for what is needed to run the website:
+- **Fly.io** – website hosting (servers in Frankfurt, Germany)
+- **Neon** – database (Amazon Web Services, Frankfurt, Germany)
+- **Google** – Calendar and Meet for sessions, Gmail for email, Gemini for the chat assistant, and Google Fonts for the website's fonts
+- **Resend** – sending emails from the website
+Some of these companies are based in the United States. Any transfer of data outside the European Economic Area is protected by the EU–US Data Privacy Framework or by the European Commission's Standard Contractual Clauses.
+privacy.sections.4.title: 5. How long we keep your data
+privacy.sections.4.body: - **Account and session requests:** until you delete your account. Deleting it permanently removes your account and your session requests.
+- **Contact messages:** in the practice's email for as long as needed to answer you and follow up.
+- **Chat conversations:** not stored by the website; they are removed from your browser when you close the tab or start a new conversation.
+- **Server logs:** for a short period, only for security and troubleshooting.
+privacy.sections.5.title: 6. Your rights
+privacy.sections.5.body: Under the GDPR you have the right to:
+- access the personal data we hold about you
+- have incorrect data corrected
+- have your data deleted
+- restrict or object to how we use it
+- receive your data in a portable format
+You can change your name and password, and delete your account yourself, on your [profile page](/profil). For anything else, write to [psihologancaalexandra@gmail.com](mailto:psihologancaalexandra@gmail.com). We reply within one month.
+If you believe your data is not handled correctly, you can complain to the Romanian data protection authority, ANSPDCP (https://www.dataprotection.ro), or to the authority in your own country, for example Datatilsynet in Denmark.
+privacy.sections.6.title: 7. Cookies and storage in your browser
+privacy.sections.6.body: This website does not use cookies, analytics or advertising trackers. It only keeps what it needs to work in your browser's storage:
+- your login session (for up to 8 hours)
+- your language choice
+- your chat conversation (until you close the tab)
+Because this storage is strictly necessary, no consent banner is needed. When the page loads, your browser also downloads the fonts from Google Fonts, so Google receives your IP address.
+privacy.sections.7.title: 8. Security
+privacy.sections.7.body: All traffic to the website is encrypted (HTTPS), passwords are stored only as secure hashes, and only the practice has access to the administration area.
+privacy.sections.8.title: 9. Changes to this policy
+privacy.sections.8.body: If we change how we handle personal data, we will update this page and the date at the top.
 
 [prices]
 Individual session: 200 RON / session (50 min). A good way to begin therapy or attend occasional sessions. 50-minute session In person or online Initial assessment and therapy plan Complete confidentiality

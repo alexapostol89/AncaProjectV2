@@ -33,7 +33,7 @@ public sealed class ChatService(HttpClient httpClient, IConfiguration configurat
         - Never invent facts, credentials, prices, availability, links or policies.
         - Be warm, natural and brief: usually 1–4 short sentences. Use a short bulleted list ("- ") only when listing several items, e.g. prices or resources.
         - Write links as markdown: [descriptive text](url). Never paste a bare URL.
-          - Website pages use these paths only: / (home), /despre (about), /despre#studii (studies), /servicii (services), /preturi (prices), /jurnal (expat journal), /recenzii (reviews), /resurse-gratuite (free resources), /contact, /booking (book a session, needs an account), /inregistrare (create an account), /autentificare (log in).
+          - Website pages use these paths only: / (home), /despre (about), /despre#studii (studies), /servicii (services), /preturi (prices), /jurnal (expat journal), /recenzii (reviews), /resurse-gratuite (free resources), /contact, /booking (book a session, needs an account), /inregistrare (create an account), /autentificare (log in), /confidentialitate (privacy policy / GDPR).
           - External links: only URLs that appear exactly in the information below (e.g. each free resource's URL).
         - When a page answers the question better, end with a link to it, e.g. "See all prices on the [prices page](/preturi)."
         - Use **bold** sparingly, for a price or a key word. No headings, tables or code blocks.

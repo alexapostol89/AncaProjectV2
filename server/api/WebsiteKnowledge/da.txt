@@ -1,5 +1,5 @@
 Public website content (language: da)
-This is the complete text and factual content for the public Home, About, Services, Education, Pricing, Contact, Journal, Booking, Booking Errors, and Footer sections.
+This is the complete text and factual content for the public Home, About, Services, Education, Pricing, Contact, Journal, Booking, Booking Errors, Footer, and Privacy policy (GDPR) sections.
 Use these facts to answer the visitor. Search across all relevant sections before deciding information is missing.
 
 [home]
@@ -233,6 +233,58 @@ bookingErrors.generic: Der opstod en fejl. Prøv venligst igen.
 [footer]
 footer.tagline: Privat psykologpraksis
 footer.copyright: Skabt med omtanke for indre balance.
+footer.privacy: Privatlivspolitik (GDPR)
+
+[privacy]
+privacy.subtitle: GDPR
+privacy.title: Privatlivspolitik
+privacy.updated: Senest opdateret: 2. december 2026
+privacy.intro: Dit privatliv er vigtigt, især når du søger psykologisk støtte. Denne side forklarer i et enkelt sprog, hvilke personoplysninger hjemmesiden indsamler, hvorfor, hvem der hjælper med at behandle dem, og hvilke rettigheder du har efter EU's databeskyttelsesforordning (GDPR).
+privacy.sections.0.title: 1. Hvem er ansvarlig for dine oplysninger
+privacy.sections.0.body: Dataansvarlig er Anca Alexandra Berbunschi, psykolog og integrativ psykoterapeut (Cabinet Individual de Psihologie, Iași, Rumænien).
+Har du spørgsmål om dine personoplysninger, så skriv til [psihologancaalexandra@gmail.com](mailto:psihologancaalexandra@gmail.com) eller brug [kontaktsiden](/contact).
+privacy.sections.1.title: 2. Hvilke oplysninger vi indsamler
+privacy.sections.1.body: - **Konto:** dit navn, din e-mailadresse og din adgangskode. Adgangskoden gemmes kun som en sikker hash, aldrig i læsbar form. Vi gemmer også, hvornår kontoen blev oprettet, og hvornår du sidst loggede ind.
+- **Anmodninger om sessioner:** den dato og det tidspunkt, du vælger, anmodningens status og, hvis en anmodning afvises, den angivne begrundelse. Når en session godkendes, føjes den til klinikkens Google Kalender med dit navn og din e-mail, og du modtager en invitation med et Google Meet-link.
+- **Kontaktformular:** dit navn, din e-mail, dit telefonnummer (valgfrit), den type session, du er interesseret i, og din besked. Beskeden sendes til klinikken via e-mail og gemmes ikke på hjemmesiden.
+- **Chatassistent:** dine spørgsmål sendes til Googles AI-tjeneste Gemini for at lave et svar. Hjemmesiden gemmer ikke samtaler; de findes kun i din browser, indtil du lukker fanen eller starter en ny samtale.
+- **Tekniske oplysninger:** din IP-adresse og grundlæggende oplysninger om forespørgsler, som bruges af sikkerhedshensyn (fx for at begrænse misbrug af formularerne) og gemmes i kortvarige serverlogfiler.
+Hjemmesiden beder ikke om helbredsoplysninger. Del venligst ikke oplysninger om dit helbred i formularerne eller i chatten; de hører hjemme i dine sessioner.
+privacy.sections.2.title: 3. Hvorfor vi bruger dine oplysninger, og på hvilket retsgrundlag
+privacy.sections.2.body: - **For at levere den service, du beder om** (art. 6, stk. 1, litra b, GDPR, aftale): oprettelse og administration af din konto, håndtering af anmodninger om sessioner og afsendelse af e-mails og kalenderinvitationer om dem.
+- **Legitim interesse** (art. 6, stk. 1, litra f, GDPR): svar på beskeder via kontaktformularen, svar på spørgsmål via chatassistenten og sikkerhed på hjemmesiden.
+Vi sælger ikke dine oplysninger, bruger dem ikke til reklame og træffer ikke automatiske afgørelser om dig.
+privacy.sections.3.title: 4. Hvem behandler oplysninger på vores vegne
+privacy.sections.3.body: Vi bruger nogle få pålidelige leverandører, hver kun til det, der er nødvendigt for at drive hjemmesiden:
+- **Fly.io** – hosting af hjemmesiden (servere i Frankfurt, Tyskland)
+- **Neon** – database (Amazon Web Services, Frankfurt, Tyskland)
+- **Google** – Kalender og Meet til sessioner, Gmail til e-mail, Gemini til chatassistenten og Google Fonts til hjemmesidens skrifttyper
+- **Resend** – afsendelse af e-mails fra hjemmesiden
+Nogle af disse virksomheder har hjemsted i USA. Enhver overførsel af oplysninger uden for Det Europæiske Økonomiske Samarbejdsområde er beskyttet af EU-US Data Privacy Framework eller af Europa-Kommissionens standardkontraktbestemmelser.
+privacy.sections.4.title: 5. Hvor længe vi opbevarer dine oplysninger
+privacy.sections.4.body: - **Konto og anmodninger om sessioner:** indtil du sletter din konto. Sletning fjerner permanent din konto og dine anmodninger.
+- **Beskeder via kontaktformularen:** i klinikkens e-mail, så længe det er nødvendigt for at svare dig og følge op.
+- **Chatsamtaler:** gemmes ikke af hjemmesiden; de fjernes fra din browser, når du lukker fanen eller starter en ny samtale.
+- **Serverlogfiler:** i en kort periode, kun af hensyn til sikkerhed og fejlfinding.
+privacy.sections.5.title: 6. Dine rettigheder
+privacy.sections.5.body: Efter GDPR har du ret til at:
+- få indsigt i de personoplysninger, vi har om dig
+- få forkerte oplysninger rettet
+- få dine oplysninger slettet
+- begrænse eller gøre indsigelse mod vores brug af dem
+- modtage dine oplysninger i et overførbart format
+Du kan selv ændre dit navn og din adgangskode og slette din konto på din [profilside](/profil). For alt andet kan du skrive til [psihologancaalexandra@gmail.com](mailto:psihologancaalexandra@gmail.com). Vi svarer inden for en måned.
+Hvis du mener, at dine oplysninger ikke behandles korrekt, kan du klage til den rumænske databeskyttelsesmyndighed ANSPDCP (https://www.dataprotection.ro) eller til myndigheden i dit eget land, fx Datatilsynet i Danmark.
+privacy.sections.6.title: 7. Cookies og lagring i din browser
+privacy.sections.6.body: Hjemmesiden bruger ikke cookies, analyseværktøjer eller reklamesporing. Den gemmer kun det, den har brug for for at fungere, i din browsers lager:
+- din login-session (i op til 8 timer)
+- dit valg af sprog
+- din chatsamtale (indtil du lukker fanen)
+Da denne lagring er strengt nødvendig, kræves der ikke et samtykkebanner. Når siden indlæses, henter din browser også skrifttyperne fra Google Fonts, så Google modtager din IP-adresse.
+privacy.sections.7.title: 8. Sikkerhed
+privacy.sections.7.body: Al trafik til hjemmesiden er krypteret (HTTPS), adgangskoder gemmes kun som sikre hashes, og kun klinikken har adgang til administrationsområdet.
+privacy.sections.8.title: 9. Ændringer af denne politik
+privacy.sections.8.body: Hvis vi ændrer den måde, vi behandler personoplysninger på, opdaterer vi denne side og datoen øverst.
 
 [prices]
 Individuel session: 200 RON / session (50 min.). Velegnet til at begynde et forløb eller til enkelte samtaler. Varighed: 50 minutter Fysisk eller online Indledende vurdering og terapiplan Fuld fortrolighed

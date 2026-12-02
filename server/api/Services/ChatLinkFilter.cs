@@ -13,7 +13,7 @@ public static partial class ChatLinkFilter
     public static readonly IReadOnlySet<string> SitePages = new HashSet<string>(StringComparer.OrdinalIgnoreCase)
     {
         "/", "/despre", "/despre#studii", "/servicii", "/preturi", "/contact", "/jurnal",
-        "/recenzii", "/resurse-gratuite", "/booking", "/autentificare", "/inregistrare",
+        "/recenzii", "/resurse-gratuite", "/booking", "/autentificare", "/inregistrare", "/confidentialitate",
     };
 
     private const string TrailingPunctuation = ".,;:!?";

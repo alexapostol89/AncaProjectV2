@@ -450,7 +450,8 @@
   },
   "footer": {
     "tagline": "Cabinet Individual de Psihologie",
-    "copyright": "Creat cu grijă pentru echilibru interior."
+    "copyright": "Creat cu grijă pentru echilibru interior.",
+    "privacy": "Politica de confidențialitate (GDPR)"
   },
   "chat": {
     "open": "Întreabă-mă",
@@ -527,6 +528,50 @@
       {
         "title": "Meditație ghidată Lacul (demo pachet de meditații pentru relaxare, claritate mintală, stare de siguranță, diminuare overthinking)",
         "description": "O meditație demonstrativă pentru relaxare și claritate mintală."
+      }
+    ]
+  },
+  "privacy": {
+    "subtitle": "GDPR",
+    "title": "Politica de confidențialitate",
+    "updated": "Ultima actualizare: 2 decembrie 2026",
+    "intro": "Confidențialitatea ta contează, mai ales atunci când cauți sprijin psihologic. Această pagină explică, pe înțelesul tuturor, ce date personale colectează acest site, de ce, cine ajută la prelucrarea lor și ce drepturi ai conform Regulamentului general privind protecția datelor (GDPR).",
+    "sections": [
+      {
+        "title": "1. Cine este responsabil de datele tale",
+        "body": "Operatorul de date este Anca Alexandra Berbunschi, psiholog și psihoterapeut integrativ (Cabinet Individual de Psihologie, Iași, România).\nPentru orice întrebare despre datele tale personale, scrie la [psihologancaalexandra@gmail.com](mailto:psihologancaalexandra@gmail.com) sau folosește [pagina de contact](/contact)."
+      },
+      {
+        "title": "2. Ce date colectăm",
+        "body": "- **Contul:** numele, adresa de email și parola. Parola este păstrată doar sub formă criptată (hash), niciodată în clar. Păstrăm și data creării contului și data ultimei autentificări.\n- **Cererile de programare:** data și ora alese, statusul cererii și, dacă o cerere este respinsă, motivul. Când o ședință este aprobată, ea este adăugată în Google Calendar-ul cabinetului cu numele și emailul tău, iar tu primești o invitație cu un link Google Meet.\n- **Formularul de contact:** numele, emailul, numărul de telefon (opțional), tipul de ședință care te interesează și mesajul tău. Mesajul este trimis prin email cabinetului și nu este păstrat pe site.\n- **Asistentul de chat:** întrebările tale sunt trimise serviciului de inteligență artificială Gemini de la Google pentru a genera un răspuns. Site-ul nu salvează conversațiile; ele rămân doar în browserul tău până închizi fila sau începi o conversație nouă.\n- **Date tehnice:** adresa IP și detalii de bază despre cereri, folosite pentru securitate (de exemplu pentru a limita abuzul formularelor) și păstrate în jurnale de server pe termen scurt.\nSite-ul nu cere informații despre sănătate. Te rugăm să nu împărtășești detalii despre sănătatea ta în formulare sau în chat; acestea își au locul în ședințe."
+      },
+      {
+        "title": "3. De ce folosim datele tale și pe ce temei legal",
+        "body": "- **Pentru a oferi serviciul pe care îl soliciți** (art. 6 alin. (1) lit. b) GDPR, contract): crearea și administrarea contului, gestionarea cererilor de programare și trimiterea de emailuri și invitații în calendar legate de acestea.\n- **Interes legitim** (art. 6 alin. (1) lit. f) GDPR): răspunsul la mesajele de contact, răspunsul la întrebări prin asistentul de chat și menținerea securității site-ului.\nNu vindem datele tale, nu le folosim pentru publicitate și nu luăm decizii automate despre tine."
+      },
+      {
+        "title": "4. Cine prelucrează date în numele nostru",
+        "body": "Folosim câțiva furnizori de încredere, fiecare doar pentru ce este necesar funcționării site-ului:\n- **Fly.io** – găzduirea site-ului (servere în Frankfurt, Germania)\n- **Neon** – baza de date (Amazon Web Services, Frankfurt, Germania)\n- **Google** – Calendar și Meet pentru ședințe, Gmail pentru email, Gemini pentru asistentul de chat și Google Fonts pentru fonturile site-ului\n- **Resend** – trimiterea emailurilor de pe site\nUnele dintre aceste companii au sediul în Statele Unite. Orice transfer de date în afara Spațiului Economic European este protejat prin Cadrul UE–SUA privind protecția datelor sau prin Clauzele contractuale standard ale Comisiei Europene."
+      },
+      {
+        "title": "5. Cât timp păstrăm datele tale",
+        "body": "- **Contul și cererile de programare:** până când îți ștergi contul. Ștergerea elimină definitiv contul și cererile tale de programare.\n- **Mesajele de contact:** în emailul cabinetului, cât timp este necesar pentru a-ți răspunde și pentru a da curs discuției.\n- **Conversațiile din chat:** nu sunt păstrate de site; sunt șterse din browserul tău când închizi fila sau începi o conversație nouă.\n- **Jurnalele de server:** pentru o perioadă scurtă, doar pentru securitate și depanare."
+      },
+      {
+        "title": "6. Drepturile tale",
+        "body": "Conform GDPR, ai dreptul:\n- să accesezi datele personale pe care le deținem despre tine\n- să ceri corectarea datelor incorecte\n- să ceri ștergerea datelor\n- să restricționezi modul în care le folosim sau să te opui acestuia\n- să primești datele într-un format portabil\nÎți poți modifica numele și parola și îți poți șterge singur(ă) contul din [pagina de profil](/profil). Pentru orice altceva, scrie la [psihologancaalexandra@gmail.com](mailto:psihologancaalexandra@gmail.com). Răspundem în cel mult o lună.\nDacă ai impresia că datele tale nu sunt tratate corect, poți depune o plângere la Autoritatea Națională de Supraveghere a Prelucrării Datelor cu Caracter Personal (ANSPDCP, https://www.dataprotection.ro) sau la autoritatea din țara ta, de exemplu Datatilsynet în Danemarca."
+      },
+      {
+        "title": "7. Cookie-uri și stocarea în browser",
+        "body": "Acest site nu folosește cookie-uri, instrumente de analiză sau trackere de publicitate. Păstrează în spațiul de stocare al browserului doar ce îi este necesar pentru a funcționa:\n- sesiunea de autentificare (cel mult 8 ore)\n- limba aleasă\n- conversația din chat (până închizi fila)\nDeoarece această stocare este strict necesară, nu este nevoie de un banner de consimțământ. La încărcarea paginii, browserul descarcă și fonturile de la Google Fonts, așa că Google primește adresa ta IP."
+      },
+      {
+        "title": "8. Securitate",
+        "body": "Tot traficul către site este criptat (HTTPS), parolele sunt păstrate doar sub formă criptată (hash), iar zona de administrare este accesibilă doar cabinetului."
+      },
+      {
+        "title": "9. Modificări ale acestei politici",
+        "body": "Dacă schimbăm modul în care prelucrăm datele personale, vom actualiza această pagină și data din partea de sus."
       }
     ]
   }

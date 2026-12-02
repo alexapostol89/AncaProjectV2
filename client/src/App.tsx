@@ -9,6 +9,7 @@ import Contact from './pages/Contact';
 import ExpatJournal from './pages/ExpatJournal';
 import Reviews from './pages/Reviews';
 import FreeResources from './pages/FreeResources';
+import Privacy from './pages/Privacy';
 import Login from './pages/Login';
 import Register from './pages/Register';
 import Booking from './pages/Booking';
@@ -45,6 +46,7 @@ export default function App() {
                         <Route path="/jurnal" element={<RequireRole allow={['Guest', 'User']}><ExpatJournal /></RequireRole>} />
                         <Route path="/recenzii" element={<RequireRole allow={['Guest', 'User']}><Reviews /></RequireRole>} />
                         <Route path="/resurse-gratuite" element={<RequireRole allow={['Guest', 'User']}><FreeResources /></RequireRole>} />
+                        <Route path="/confidentialitate" element={<Privacy />} />
                         <Route path="/autentificare" element={<Login />} />
                         <Route path="/inregistrare" element={<Register />} />
                     </Routes>

@@ -2,10 +2,10 @@ import type { ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 
 /**
- * Renders a chatbot reply: the small markdown subset the bot is told to use
- * ([text](url) links, **bold**, "- " lists, line breaks) plus bare https URLs.
- * Built as React elements (no innerHTML), and only /site paths and https links
- * become links. The server already removes links the website doesn't have.
+ * Renders simple formatted text: chatbot replies and the privacy policy. Supports the small
+ * markdown subset [text](url) links, **bold**, "- " lists and line breaks, plus bare https URLs.
+ * Built as React elements (no innerHTML); only /site paths, https and mailto links become links.
+ * For the chat, the server already removes links the website doesn't have.
  */
 const INLINE = /\[([^\]\n]+)\]\(([^)\s]+)\)|\*\*([^*\n]+)\*\*|(https?:\/\/[^\s)\]<>"]+)/g;
 const LIST_ITEM = /^\s*[-*•]\s+/;
@@ -13,6 +13,7 @@ const LIST_ITEM = /^\s*[-*•]\s+/;
 function ChatLink({ href, children, onNavigate }: { href: string; children: ReactNode; onNavigate?: () => void }) {
     if (href.startsWith('/')) return <Link to={href} onClick={onNavigate}>{children}</Link>;
     if (href.startsWith('https://')) return <a href={href} target="_blank" rel="noopener noreferrer">{children}</a>;
+    if (href.startsWith('mailto:')) return <a href={href}>{children}</a>;
     return <>{children}</>;
 }
 
@@ -39,7 +40,7 @@ function renderInline(text: string, onNavigate?: () => void): ReactNode[] {
     return parts;
 }
 
-export default function ChatMessageText({ text, onNavigate }: { text: string; onNavigate?: () => void }) {
+export default function RichText({ text, onNavigate }: { text: string; onNavigate?: () => void }) {
     const blocks: ReactNode[] = [];
     let list: string[] = [];
 

@@ -2,7 +2,7 @@ import { useEffect, useRef, useState, type FormEvent } from 'react';
 import { MessageCircle, RotateCcw, Send, X } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { API_URL } from '../services/api';
-import ChatMessageText from './ChatMessageText';
+import RichText from './RichText';
 import '../Css/ChatWidget.css';
 
 type Message = { role: 'user' | 'assistant'; content: string };
@@ -109,7 +109,7 @@ export default function ChatWidget() {
                     {messages.map((message, index) => (
                         <div className={`chat-message ${message.role}`} key={`${index}-${message.role}`}>
                             {message.role === 'assistant'
-                                ? <ChatMessageText text={message.content} onNavigate={closeOnSmallScreens} />
+                                ? <RichText text={message.content} onNavigate={closeOnSmallScreens} />
                                 : <p>{message.content}</p>}
                         </div>
                     ))}
