@@ -385,6 +385,21 @@ h1, h2, h3, h4, .font-serif {
 
 /* ===== Responsive ===== */
 
+/* The name and the flags/login area never shrink: if space runs out, the
+   breakpoints below hide extras or switch to the ☰ menu instead. */
+.nav-brand, .nav-actions { flex-shrink: 0; }
+.brand-name { white-space: nowrap; }
+
+/* Below ~2200px there's no room for every extra at once (screens ≥1800px are also
+   zoomed 115%), so the language codes and the login/logout text give way. */
+@media (max-width: 2200px) {
+  .navbar { padding-left: 3%; padding-right: 3%; }
+  .language-code { display: none; }
+  .nav-action-label { display: none; }
+  .nav-user-name { display: none; }
+  .btn-nav-outline { padding: 0.45rem 0.6rem; }
+}
+
 /* Laptop: less room → login/logout show only their icon. */
 @media (max-width: 1440px) {
   .brand-title { display: none; }
@@ -400,8 +415,8 @@ h1, h2, h3, h4, .font-serif {
   .language-code { display: none; }
 }
 
-/* Tablet & phone: links move into a dropdown opened by the ☰ button. */
-@media (max-width: 1100px) {
+/* Tablet & small laptop: links move into a dropdown opened by the ☰ button. */
+@media (max-width: 1366px) {
   .brand-title { display: block; }
   .menu-toggle { display: inline-flex; }
   .nav-actions { padding-left: 0; border-left: none; }
@@ -534,6 +549,6 @@ html { zoom: var(--page-zoom); }
 .brand-title .stable-label { justify-items: start; }
 
 /* In the ☰ dropdown the links are stacked, so keep them left-aligned. */
-@media (max-width: 1100px) {
+@media (max-width: 1366px) {
   .nav-links .stable-label { justify-items: start; }
 }
