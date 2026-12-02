@@ -16,7 +16,8 @@ public sealed class ChatTurn
 {
     [Required]
     public string Role { get; set; } = string.Empty;
-    [Required, StringLength(1000, MinimumLength = 1)]
+    /// <summary>Assistant replies can be long (lists with links), so history turns may be longer than a new message.</summary>
+    [Required, StringLength(4000, MinimumLength = 1)]
     public string Content { get; set; } = string.Empty;
 }
 

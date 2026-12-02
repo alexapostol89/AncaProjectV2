@@ -400,7 +400,13 @@
     "freeResources.items.6.title": "e6aed10ab0975f03",
     "freeResources.items.6.description": "5d194253c94f0bb0",
     "meta.name": "f0fb10890926c48e",
-    "nav.tagline": "e05faf002c23d076"
+    "nav.tagline": "e05faf002c23d076",
+    "chat.reset": "7f031b1a1a17353e",
+    "chat.suggestionsLabel": "8866b11b5ccefb52",
+    "chat.rateLimited": "d3a60a0396546209",
+    "chat.suggestions.0": "3e61c5d138538f3e",
+    "chat.suggestions.1": "ce506ca0d65a3799",
+    "chat.suggestions.2": "12fe14930a0202a6"
   },
   "da": {
     "meta.title": "d29b2b179f3cc32a",
@@ -803,6 +809,12 @@
     "freeResources.items.6.title": "e6aed10ab0975f03",
     "freeResources.items.6.description": "5d194253c94f0bb0",
     "meta.name": "f0fb10890926c48e",
-    "nav.tagline": "e05faf002c23d076"
+    "nav.tagline": "e05faf002c23d076",
+    "chat.reset": "7f031b1a1a17353e",
+    "chat.suggestionsLabel": "8866b11b5ccefb52",
+    "chat.rateLimited": "d3a60a0396546209",
+    "chat.suggestions.0": "3e61c5d138538f3e",
+    "chat.suggestions.1": "ce506ca0d65a3799",
+    "chat.suggestions.2": "12fe14930a0202a6"
   }
 }

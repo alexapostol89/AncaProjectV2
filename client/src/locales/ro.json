@@ -462,7 +462,15 @@
     "send": "Trimite mesajul",
     "thinking": "Pregătesc un răspuns…",
     "error": "Nu m-am putut conecta acum. Încearcă din nou sau folosește pagina de contact.",
-    "disclaimer": "Mesajele sunt procesate de furnizorul AI. Doar pentru informații generale; te rugăm să nu trimiți detalii personale sau medicale sensibile. Chatul nu este monitorizat pentru urgențe."
+    "disclaimer": "Mesajele sunt procesate de furnizorul AI. Doar pentru informații generale; te rugăm să nu trimiți detalii personale sau medicale sensibile. Chatul nu este monitorizat pentru urgențe.",
+    "reset": "Conversație nouă",
+    "suggestionsLabel": "Întrebări sugerate",
+    "suggestions": [
+      "Cât costă o ședință?",
+      "Cum pot programa o ședință?",
+      "Ce resurse gratuite există?"
+    ],
+    "rateLimited": "Trimiți mesaje puțin prea repede. Te rog să aștepți un minut și să încerci din nou."
   },
   "reviews": {
     "subtitle": "Cuvinte care mă încurajează",

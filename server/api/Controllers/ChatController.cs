@@ -1,4 +1,4 @@
-﻿using api.Configuration;
+using api.Configuration;
 using api.DTOs.Chat;
 using api.Services;
 using Microsoft.AspNetCore.Authorization;
@@ -14,7 +14,7 @@ namespace api.Controllers;
 public sealed class ChatController(ChatService chatService) : ControllerBase
 {
     [HttpPost]
-    [RequestSizeLimit(12 * 1024)]
+    [RequestSizeLimit(64 * 1024)]
     public async Task<IActionResult> Reply([FromBody] ChatRequest request, CancellationToken cancellationToken)
     {
         if (request.History.Any(turn => turn.Role is not ("user" or "assistant")))

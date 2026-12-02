@@ -462,7 +462,15 @@
     "send": "Send besked",
     "thinking": "Jeg forbereder et svar…",
     "error": "Jeg kunne ikke oprette forbindelse lige nu. Prøv igen, eller brug kontaktsiden.",
-    "disclaimer": "Beskeder behandles af AI-udbyderen. Kun til generel information; del ikke følsomme personlige eller helbredsmæssige oplysninger. Chatten overvåges ikke ved nødsituationer."
+    "disclaimer": "Beskeder behandles af AI-udbyderen. Kun til generel information; del ikke følsomme personlige eller helbredsmæssige oplysninger. Chatten overvåges ikke ved nødsituationer.",
+    "reset": "Ny samtale",
+    "suggestionsLabel": "Foreslåede spørgsmål",
+    "suggestions": [
+      "Hvad koster en session?",
+      "Hvordan booker jeg en session?",
+      "Hvilke gratis ressourcer findes der?"
+    ],
+    "rateLimited": "Du sender beskeder lidt for hurtigt. Vent venligst et minut, og prøv igen."
   },
   "reviews": {
     "subtitle": "Ord, der opmuntrer mig",
