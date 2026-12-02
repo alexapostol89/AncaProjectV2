@@ -4,10 +4,10 @@ import { useTranslation } from 'react-i18next';
 import { LogIn, LogOut, Menu, UserRound, X } from 'lucide-react';
 import { useAuth } from '../context/useAuth';
 import LanguageSelector from './LanguageSelector';
+import StableLabel, { type NavKey } from './StableLabel';
 import { usePendingBookings } from './usePendingBookings';
-import type en from '../locales/en.json';
 
-type NavItem = { to: string; key: `nav.${keyof typeof en.nav}`; highlight?: boolean; badge?: boolean };
+type NavItem = { to: string; key: NavKey; highlight?: boolean; badge?: boolean };
 
 /** What visitors and clients see: the practice's public pages. */
 const publicLinks: NavItem[] = [
@@ -46,7 +46,7 @@ export default function Navbar() {
                 <div className="brand-logo">Ψ</div>
                 <div>
                     <div className="brand-name">Anca Alexandra Berbunschi</div>
-                    <span className="brand-title">{t('nav.tagline')}</span>
+                    <span className="brand-title"><StableLabel k="nav.tagline" /></span>
                 </div>
             </NavLink>
 
@@ -60,7 +60,7 @@ export default function Navbar() {
                             className={({ isActive }) => [link.highlight ? 'btn-nav' : '', isActive ? 'active-link' : ''].join(' ').trim()}
                             title={link.badge && pendingBookings > 0 ? pendingLabel : undefined}
                         >
-                            {t(link.key)}
+                            <StableLabel k={link.key} />
                             {link.badge && pendingBookings > 0 && (
                                 <span className="nav-link-badge" aria-label={pendingLabel}>{pendingBookings > 99 ? '99+' : pendingBookings}</span>
                             )}
@@ -87,12 +87,12 @@ export default function Navbar() {
                             <UserRound size={16} /> <span className="nav-user-name">{user.fullName.split(' ')[0]}</span>
                         </NavLink>
                         <button type="button" className="btn-nav-outline" onClick={() => { logout(); closeMenu(); }} aria-label={t('nav.logout')} title={t('nav.logout')}>
-                            <LogOut size={16} /> <span className="nav-action-label">{t('nav.logout')}</span>
+                            <LogOut size={16} /> <span className="nav-action-label"><StableLabel k="nav.logout" /></span>
                         </button>
                     </div>
                 ) : (
                     <NavLink to="/autentificare" className="btn-nav-outline" onClick={closeMenu} aria-label={t('nav.login')} title={t('nav.login')}>
-                        <LogIn size={16} /> <span className="nav-action-label">{t('nav.login')}</span>
+                        <LogIn size={16} /> <span className="nav-action-label"><StableLabel k="nav.login" /></span>
                     </NavLink>
                 )}
                 <button

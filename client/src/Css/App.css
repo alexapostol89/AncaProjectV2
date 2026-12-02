@@ -525,3 +525,15 @@ html { zoom: var(--page-zoom); }
   color: var(--primary);
 }
 
+
+/* Nav texts reserve the width of their longest translation (see StableLabel.tsx),
+   so switching language doesn't make the navbar jump. */
+.stable-label { display: inline-grid; justify-items: center; }
+.stable-label > span { grid-area: 1 / 1; white-space: nowrap; }
+.stable-label-ghost { visibility: hidden; }
+.brand-title .stable-label { justify-items: start; }
+
+/* In the ☰ dropdown the links are stacked, so keep them left-aligned. */
+@media (max-width: 1100px) {
+  .nav-links .stable-label { justify-items: start; }
+}
