@@ -46,7 +46,7 @@ export default function Navbar() {
                 <div className="brand-logo">Ψ</div>
                 <div>
                     <div className="brand-name">Anca Alexandra Berbunschi</div>
-                    <span className="brand-title">Psiholog • Psihoterapeut Integrativ</span>
+                    <span className="brand-title">{t('nav.tagline')}</span>
                 </div>
             </NavLink>
 

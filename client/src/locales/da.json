@@ -1,9 +1,11 @@
 {
   "meta": {
-    "title": "Anca Alexandra Berbunschi — Psykolog"
+    "title": "Anca Alexandra Berbunschi — Psykolog",
+    "name": "Anca Alexandra Berbunschi"
   },
   "nav": {
     "home": "Hjem",
+    "tagline": "Psykolog • Integrativ psykoterapeut",
     "about": "Om mig",
     "services": "Ydelser",
     "education": "Uddannelse",

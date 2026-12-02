@@ -1,9 +1,11 @@
 {
   "meta": {
-    "title": "Anca Alexandra Berbunschi — Psiholog"
+    "title": "Anca Alexandra Berbunschi — Psiholog",
+    "name": "Anca Alexandra Berbunschi"
   },
   "nav": {
     "home": "Acasă",
+    "tagline": "Psiholog • Psihoterapeut Integrativ",
     "about": "Despre mine",
     "services": "Servicii",
     "education": "Studii",

@@ -20,12 +20,14 @@ import "./Css/App.css";
 import { AuthProvider } from './context/AuthContext';
 import RequireRole from './components/RequireRole';
 import ChatWidget from './components/ChatWidget';
+import PageTitle from './components/PageTitle';
 
 export default function App() {
     return (
         <AuthProvider>
         <Router>
             <div className="app-layout">
+                <PageTitle />
                 <Navbar />
                 <main className="main-content">
                     <Routes>

@@ -43,10 +43,9 @@ i18n
         interpolation: { escapeValue: false }, // React already escapes
     });
 
-// Keep <html lang> and the tab title in the current language.
+// Keep <html lang> in the current language (the tab title is set per page in components/PageTitle.tsx).
 function updateDocument() {
     document.documentElement.lang = i18n.resolvedLanguage ?? 'en';
-    document.title = i18n.t('meta.title');
 }
 i18n.on('languageChanged', updateDocument);
 updateDocument();

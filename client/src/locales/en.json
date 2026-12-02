@@ -1,9 +1,11 @@
 {
   "meta": {
-    "title": "Anca Alexandra Berbunschi — Psychologist"
+    "title": "Anca Alexandra Berbunschi — Psychologist",
+    "name": "Anca Alexandra Berbunschi"
   },
   "nav": {
     "home": "Home",
+    "tagline": "Psychologist • Integrative Psychotherapist",
     "about": "About me",
     "services": "Services",
     "education": "Education",
