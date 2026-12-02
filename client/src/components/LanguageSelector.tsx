@@ -1,5 +1,6 @@
 import { useTranslation } from 'react-i18next';
 import { languageOptions } from '../i18n';
+import Flag from './Flag';
 
 export default function LanguageSelector({ className = '' }: { className?: string }) {
     const { t, i18n } = useTranslation();
@@ -17,7 +18,7 @@ export default function LanguageSelector({ className = '' }: { className?: strin
                     aria-pressed={current === option.id}
                     title={option.label}
                 >
-                    <span aria-hidden="true">{option.flag}</span>
+                    <Flag language={option.id} />
                     <span className="language-code">{option.id.toUpperCase()}</span>
                 </button>
             ))}

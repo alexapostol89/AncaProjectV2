@@ -16,10 +16,11 @@ import da from '../locales/da.json';
 export const languages = ['en', 'ro', 'da'] as const;
 export type Language = (typeof languages)[number];
 
-export const languageOptions: { id: Language; label: string; flag: string }[] = [
-    { id: 'ro', label: 'Română', flag: '🇷🇴' },
-    { id: 'en', label: 'English', flag: '🇬🇧' },
-    { id: 'da', label: 'Dansk', flag: '🇩🇰' },
+/** Flags for these are drawn in components/Flag.tsx. */
+export const languageOptions: { id: Language; label: string }[] = [
+    { id: 'ro', label: 'Română' },
+    { id: 'en', label: 'English' },
+    { id: 'da', label: 'Dansk' },
 ];
 
 i18n
