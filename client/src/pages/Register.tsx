@@ -2,7 +2,7 @@ import { useState, type FormEvent } from 'react';
 import { Link, Navigate, useLocation, useNavigate } from 'react-router-dom';
 import { AlertCircle, Info, UserPlus } from 'lucide-react';
 import { useAuth } from '../context/useAuth';
-import { useTranslation } from 'react-i18next';
+import { Trans, useTranslation } from 'react-i18next';
 import { isStrongPassword, isValidEmail } from '../services/authService';
 import { authErrorKey } from './authErrors';
 import '../Css/Contact.css';
@@ -17,6 +17,7 @@ export default function Register() {
     const from = (location.state as { from?: string } | null)?.from;
 
     const [form, setForm] = useState({ fullName: '', email: '', password: '', confirmPassword: '' });
+    const [acceptPrivacy, setAcceptPrivacy] = useState(false);
     const [errors, setErrors] = useState<Record<string, string>>({});
     const [serverError, setServerError] = useState('');
     const [submitting, setSubmitting] = useState(false);
@@ -34,13 +35,14 @@ export default function Register() {
         if (!isValidEmail(form.email)) validationErrors.email = t('emailError');
         if (!isStrongPassword(form.password)) validationErrors.password = t('passwordWeak');
         if (form.confirmPassword !== form.password) validationErrors.confirmPassword = t('passwordMismatch');
+        if (!acceptPrivacy) validationErrors.privacy = t('privacyRequired');
         setErrors(validationErrors);
         if (Object.keys(validationErrors).length) return;
 
         setSubmitting(true);
         setServerError('');
         try {
-            await register(form.fullName.trim(), form.email.trim(), form.password);
+            await register(form.fullName.trim(), form.email.trim(), form.password, acceptPrivacy);
             navigate(from ?? '/', { replace: true });
         } catch (err) {
             setServerError(t(authErrorKey(err)));
@@ -73,6 +75,20 @@ export default function Register() {
                     <label htmlFor="register-confirm">{t('confirmPassword')}</label>
                     <input id="register-confirm" type="password" autoComplete="new-password" value={form.confirmPassword} onChange={(e) => updateField('confirmPassword', e.target.value)} aria-invalid={!!errors.confirmPassword} />
                     {errors.confirmPassword && <span className="field-error">{errors.confirmPassword}</span>}
+                </div>
+                <div className="form-group auth-consent">
+                    <label htmlFor="register-privacy">
+                        <input
+                            id="register-privacy"
+                            type="checkbox"
+                            checked={acceptPrivacy}
+                            onChange={(e) => { setAcceptPrivacy(e.target.checked); setErrors((prev) => ({ ...prev, privacy: '' })); }}
+                            aria-invalid={!!errors.privacy}
+                        />
+                        {/* The policy opens in a new tab so the half-filled form isn't lost. */}
+                        <span><Trans t={t} i18nKey="privacyAccept" components={{ policy: <a href="/confidentialitate" target="_blank" rel="noopener noreferrer" /> }} /></span>
+                    </label>
+                    {errors.privacy && <span className="field-error">{errors.privacy}</span>}
                 </div>
                 <button type="submit" className="btn-primary auth-submit" disabled={submitting}>
                     <UserPlus size={18} />{submitting ? t('registering') : t('registerButton')}

@@ -61,3 +61,30 @@
         padding: 1.75rem 1.25rem;
     }
 }
+
+/* Privacy policy (GDPR) checkbox on the sign-up form */
+.auth-consent label {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.65rem;
+    font-weight: 400;
+    line-height: 1.5;
+    cursor: pointer;
+}
+
+.auth-consent input[type="checkbox"] {
+    width: 1.1rem;
+    height: 1.1rem;
+    margin-top: 0.15rem;
+    padding: 0;
+    flex-shrink: 0;
+    accent-color: var(--primary);
+    cursor: pointer;
+}
+
+.auth-consent a {
+    color: var(--primary);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}

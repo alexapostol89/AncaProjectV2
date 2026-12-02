@@ -22,7 +22,8 @@
     "login": "Autentificare",
     "logout": "Ieșire",
     "openMenu": "Deschide meniul",
-    "closeMenu": "Închide meniul"
+    "closeMenu": "Închide meniul",
+    "more": "Mai mult"
   },
   "languageSelector": {
     "label": "Selectează limba"
@@ -253,7 +254,9 @@
     "emailTaken": "Există deja un cont cu această adresă de email.",
     "tooManyRequests": "Prea multe încercări. Te rugăm să aștepți un minut și să încerci din nou.",
     "networkError": "Nu am putut contacta serverul. Verifică-ți conexiunea la internet.",
-    "serverError": "A apărut o eroare neașteptată. Te rugăm să încerci din nou."
+    "serverError": "A apărut o eroare neașteptată. Te rugăm să încerci din nou.",
+    "privacyAccept": "Am citit și accept <policy>politica de confidențialitate (GDPR)</policy>.",
+    "privacyRequired": "Te rugăm să accepți politica de confidențialitate pentru a crea un cont."
   },
   "journal": {
     "subtitle": "Ghid de transformare & introspecție",

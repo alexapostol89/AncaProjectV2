@@ -1,14 +1,16 @@
 # Anca Berbunschi — Psychology Practice Website
 
 Website for the private psychology practice of Anca Alexandra Berbunschi:
-public pages (about, services, education, pricing, the Expat Woman's Journal, contact),
-client accounts (register / login) and an admin area for user management.
-A chatbot is planned for later.
+public pages (about, services, education, pricing, the Expat Woman's Journal, reviews, free resources,
+contact, privacy policy), client accounts (register / login) with session booking, an admin area
+(users, booking requests, calendar) and a multilingual chat assistant (RO / EN / DA).
+
+**Live website: https://ancaberbunschi.com** (also https://www.ancaberbunschi.com)
 
 | Part | Tech | Folder | Production |
 |---|---|---|---|
-| Frontend | React 19 + TypeScript + Vite, react-router, i18next | `client/` | https://anca-frontend.fly.dev |
-| Backend API | ASP.NET Core (.NET 10), controllers + DTOs + services | `server/api/` | https://anca-api.fly.dev |
+| Frontend | React 19 + TypeScript + Vite, react-router, i18next | `client/` | https://ancaberbunschi.com, https://www.ancaberbunschi.com (Fly app `anca-frontend`, also at https://anca-frontend.fly.dev) |
+| Backend API | ASP.NET Core (.NET 10), controllers + DTOs + services | `server/api/` | https://anca-api.fly.dev (Fly app `anca-api`) |
 | Database | PostgreSQL on Neon (EU / Frankfurt), EF Core + Npgsql | — | Neon project, `main` branch |
 | Email | Gmail SMTP or Resend (contact form, booking emails) | — | — |
 | Hosting | Fly.io (`fra` region), Docker | `client/fly.toml`, `server/fly.toml` | — |
@@ -270,7 +272,7 @@ Base URL: `http://localhost:5039` (dev), `https://anca-api.fly.dev` (prod). 🔒
 
 | Method | Path | Body | Success | Errors (`code`) |
 |---|---|---|---|---|
-| POST | `/register` | `{ fullName, email, password }` | 200 `AuthResponse` | 400 validation, 409 `email_taken` |
+| POST | `/register` | `{ fullName, email, password, acceptPrivacyPolicy }` | 200 `AuthResponse` | 400 validation (also when `acceptPrivacyPolicy` isn't `true`: the sign-up form's GDPR checkbox), 409 `email_taken` |
 | POST | `/login` | `{ email, password }` | 200 `AuthResponse` | 401 `invalid_credentials` |
 | GET 🔒 | `/me` | — | 200 `UserDto` | 401 |
 | POST 🔒 | `/change-password` | `{ currentPassword, newPassword }` | 200 | 400 `wrong_password` |
@@ -390,16 +392,27 @@ Add it to `TARGETS` in `client/scripts/translate.mjs` (with its DeepL code), to 
 
 ## 9. Responsive design
 
-Breakpoints (see the bottom of `Css/App.css`):
+**Navbar** — no fixed breakpoint for the menu: `useNavbarLayout` measures the bar live
+(so it works at any screen size, browser zoom, Windows scaling, scrollbar width or language)
+and the login / logout button always stays visible:
+
+| Room in the bar | Behaviour |
+|---|---|
+| Everything fits | All links in a row |
+| Not all links fit | As many links as fit stay in the row, the rest go under a **More ☰** dropdown |
+| Fewer than 3 links fit | All links move into the **☰ dropdown menu** |
+
+Nav texts keep the width of their longest translation (`StableLabel`), so switching language doesn't move anything.
+
+Other breakpoints (see the bottom of `Css/App.css`):
 
 | Width | Behaviour |
 |---|---|
 | ≥ 1800px / ≥ 2400px | Whole site scaled up 15% / 35% via `--page-zoom` (so it isn't tiny on big monitors) |
-| ≤ 1440px | Login/logout buttons show only their icon; brand subtitle hidden |
-| ≤ 1200px | Language codes hidden (flags only) |
-| ≤ 1100px | Navigation moves into the **☰ dropdown menu** |
+| ≤ 2200px | Language codes (RO / EN / DA) and the user's first name hidden: flags and icons only |
+| ≤ 1440px (and 1800–2100px, which is zoomed) | Brand subtitle hidden, smaller gaps |
 | ≤ ~900px | Page grids become one column (each page's CSS); home slider grows with its content, arrows hidden |
-| ≤ 600px | Compact phone header; language flags move into the ☰ menu |
+| ≤ 600px | Compact phone header; language flags move into the ☰ menu; Log in / Log out show only their icon |
 
 Check new pages at **360, 768, 1024, 1280, 1920 and 2560px** — there must be no horizontal scrolling.
 If you use `vh` units for heights, divide by `var(--page-zoom)` (see `.hero-slider-container`).
@@ -438,7 +451,9 @@ Then:
 2. `VITE_API_URL` for production is set in `client/fly.toml` (`[build.args]`).
 3. `cd client && fly deploy`
 
-CORS: the API only accepts the origins in `Cors:AllowedOrigins` (Fly secrets `Cors__AllowedOrigins__0..n`). Add the frontend URL there when it changes.
+Custom domains: `ancaberbunschi.com` and `www.ancaberbunschi.com` point to the `anca-frontend` app; their TLS certificates are managed by Fly (`fly certs list -a anca-frontend`).
+
+CORS: the API only accepts the origins in `Cors:AllowedOrigins` (`appsettings.json`, overridable with Fly secrets `Cors__AllowedOrigins__0..n`). It must include `https://ancaberbunschi.com` and `https://www.ancaberbunschi.com`; add any new frontend URL there.
 
 ---
 

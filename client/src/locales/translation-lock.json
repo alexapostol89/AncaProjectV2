@@ -429,7 +429,10 @@
     "privacy.sections.7.title": "8d1e59ea774a9e23",
     "privacy.sections.7.body": "e989492c8cd2585a",
     "privacy.sections.8.title": "803195035cda6fff",
-    "privacy.sections.8.body": "867efc2343dacb0a"
+    "privacy.sections.8.body": "867efc2343dacb0a",
+    "auth.privacyAccept": "6f8a1e84db9b7fff",
+    "auth.privacyRequired": "cb3e2756e16f91c1",
+    "nav.more": "4bab2d8fe13fa6ab"
   },
   "da": {
     "meta.title": "d29b2b179f3cc32a",
@@ -861,6 +864,9 @@
     "privacy.sections.7.title": "8d1e59ea774a9e23",
     "privacy.sections.7.body": "e989492c8cd2585a",
     "privacy.sections.8.title": "803195035cda6fff",
-    "privacy.sections.8.body": "867efc2343dacb0a"
+    "privacy.sections.8.body": "867efc2343dacb0a",
+    "auth.privacyAccept": "6f8a1e84db9b7fff",
+    "auth.privacyRequired": "cb3e2756e16f91c1",
+    "nav.more": "4bab2d8fe13fa6ab"
   }
 }

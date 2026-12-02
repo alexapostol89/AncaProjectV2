@@ -22,7 +22,8 @@
     "login": "Log in",
     "logout": "Log out",
     "openMenu": "Open menu",
-    "closeMenu": "Close menu"
+    "closeMenu": "Close menu",
+    "more": "More"
   },
   "languageSelector": {
     "label": "Choose your language"
@@ -253,7 +254,9 @@
     "emailTaken": "An account with this email already exists.",
     "tooManyRequests": "Too many attempts. Please wait a minute and try again.",
     "networkError": "Could not reach the server. Please check your internet connection.",
-    "serverError": "Something went wrong. Please try again."
+    "serverError": "Something went wrong. Please try again.",
+    "privacyAccept": "I have read and accept the <policy>privacy policy (GDPR)</policy>.",
+    "privacyRequired": "Please accept the privacy policy to create an account."
   },
   "journal": {
     "subtitle": "A guide to transformation & introspection",

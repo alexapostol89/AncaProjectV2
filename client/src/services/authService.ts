@@ -21,8 +21,8 @@ export function login(email: string, password: string): Promise<AuthResponse> {
     return apiRequest<AuthResponse>("/api/auth/login", { method: "POST", body: { email, password } });
 }
 
-export function register(fullName: string, email: string, password: string): Promise<AuthResponse> {
-    return apiRequest<AuthResponse>("/api/auth/register", { method: "POST", body: { fullName, email, password } });
+export function register(fullName: string, email: string, password: string, acceptPrivacyPolicy: boolean): Promise<AuthResponse> {
+    return apiRequest<AuthResponse>("/api/auth/register", { method: "POST", body: { fullName, email, password, acceptPrivacyPolicy } });
 }
 
 /** Same rule as the backend (PasswordRules): 8+ characters, a lowercase letter, an uppercase letter and a digit. */

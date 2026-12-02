@@ -55,8 +55,8 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         setSession(await authService.login(email, password));
     }, []);
 
-    const register = useCallback(async (fullName: string, email: string, password: string) => {
-        setSession(await authService.register(fullName, email, password));
+    const register = useCallback(async (fullName: string, email: string, password: string, acceptPrivacyPolicy: boolean) => {
+        setSession(await authService.register(fullName, email, password, acceptPrivacyPolicy));
     }, []);
 
     const logout = useCallback(() => setSession(null), []);

@@ -6,7 +6,7 @@ export type AuthContextValue = {
     token: string | null;
     isLoggedIn: boolean;
     login: (email: string, password: string) => Promise<void>;
-    register: (fullName: string, email: string, password: string) => Promise<void>;
+    register: (fullName: string, email: string, password: string, acceptPrivacyPolicy: boolean) => Promise<void>;
     logout: () => void;
     /** Replaces the stored user after a profile change (the token stays the same). */
     updateUser: (user: User) => void;

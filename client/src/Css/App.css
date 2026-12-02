@@ -422,52 +422,51 @@ h1, h2, h3, h4, .font-serif {
   .language-code { display: none; }
 }
 
-/* Tablet & small laptop: links move into a dropdown opened by the ☰ button. */
-@media (max-width: 1439px) {
-  .brand-title { display: block; }
-  .menu-toggle { display: inline-flex; }
-  .nav-actions { padding-left: 0; border-left: none; }
+/* Compact mode (☰): the links move into a dropdown. Navbar.tsx switches it on whenever the
+   full bar doesn't fit, measured live, so it works at any screen size, zoom, scrollbar or language. */
+.navbar-compact .brand-title { display: block; }
+.navbar-compact .menu-toggle { display: inline-flex; }
+.navbar-compact .nav-actions { padding-left: 0; border-left: none; }
 
-  .nav-links {
-    display: none;
-    position: absolute;
-    top: 100%;
-    left: 0;
-    right: 0;
-    flex-direction: column;
-    align-items: stretch;
-    gap: 0;
-    padding: 0.5rem 5% 1.25rem;
-    max-height: calc(100dvh - 72px);
-    overflow-y: auto;
-    overscroll-behavior: contain;
-    background: var(--bg-cream);
-    border-bottom: 1px solid rgba(156, 102, 68, 0.15);
-    box-shadow: var(--shadow-lg);
-  }
+.navbar-compact .nav-links {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0;
+  padding: 0.5rem 5% 1.25rem;
+  max-height: calc(100dvh - 72px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  background: var(--bg-cream);
+  border-bottom: 1px solid rgba(156, 102, 68, 0.15);
+  box-shadow: var(--shadow-lg);
+}
 
-  .nav-links.open { display: flex; }
+.navbar-compact .nav-links.open { display: flex; }
 
-  .nav-links a {
-    display: block;
-    padding: 0.85rem 0;
-    font-size: 1rem;
-    border-bottom: 1px solid rgba(156, 102, 68, 0.08);
-  }
+.navbar-compact .nav-links a {
+  display: block;
+  padding: 0.85rem 0;
+  font-size: 1rem;
+  border-bottom: 1px solid rgba(156, 102, 68, 0.08);
+}
 
-  .nav-links a.active-link::after { display: none; }
+.navbar-compact .nav-links a.active-link::after { display: none; }
 
-  .nav-links a.btn-nav {
-    display: inline-block;
-    margin: 0.75rem 0 0.25rem;
-    padding: 0.6rem 1.4rem;
-    border-bottom: none;
-  }
+.navbar-compact .nav-links a.btn-nav {
+  display: inline-block;
+  margin: 0.75rem 0 0.25rem;
+  padding: 0.6rem 1.4rem;
+  border-bottom: none;
 }
 
 /* Small tablet: the subtitle under the name would push the ☰ button off the bar. */
 @media (max-width: 900px) {
-  .brand-title { display: none; }
+  .navbar .brand-title { display: none; }
 }
 
 /* Phone: compact bar (logo, name, login, ☰); language flags move into the menu. */
@@ -478,7 +477,7 @@ h1, h2, h3, h4, .font-serif {
   .brand-name { white-space: normal; }
   .brand-logo { width: 34px; height: 34px; flex-shrink: 0; }
   .brand-name { font-size: 0.95rem; line-height: 1.25; }
-  .brand-title { display: none; }
+  .navbar .brand-title { display: none; }
   .nav-actions { gap: 0.5rem; }
   .bar-language { display: none; }
   .menu-language { display: block; padding-top: 1rem; }
@@ -566,6 +565,67 @@ html { zoom: var(--page-zoom); }
 .brand-title .stable-label { justify-items: start; }
 
 /* In the ☰ dropdown the links are stacked, so keep them left-aligned. */
-@media (max-width: 1439px) {
-  .nav-links .stable-label { justify-items: start; }
+.navbar-compact .nav-links .stable-label { justify-items: start; }
+
+/* Hidden copy of the nav links, only used by useNavbarLayout to measure their widths. */
+.nav-measure {
+  position: fixed;
+  top: 0;
+  left: 0;
+  margin: 0;
+  padding: 0;
+  visibility: hidden;
+  pointer-events: none;
+  z-index: -1;
 }
+
+/* "More" button: the links that don't fit in the row (see Navbar.tsx). */
+.nav-more { position: relative; }
+
+.nav-more-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--text-dark);
+  white-space: nowrap;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.nav-more-button:hover,
+.nav-more-button.active-link,
+.nav-more-button[aria-expanded="true"] { color: var(--primary); }
+
+.nav-more-menu {
+  position: absolute;
+  top: calc(100% + 1rem);
+  right: 0;
+  z-index: 10;
+  display: grid;
+  gap: 0.15rem;
+  min-width: 210px;
+  margin: 0;
+  padding: 0.5rem;
+  list-style: none;
+  background: var(--bg-cream);
+  border: 1px solid rgba(156, 102, 68, 0.15);
+  border-radius: 14px;
+  box-shadow: var(--shadow-lg);
+}
+
+.nav-more-menu a {
+  display: block;
+  padding: 0.6rem 0.85rem;
+  border-radius: 10px;
+}
+
+.nav-more-menu a:hover { background: var(--accent-soft); }
+.nav-more-menu a.active-link::after { display: none; }
+.nav-more-menu a.btn-nav { text-align: center; margin-top: 0.25rem; }
+.nav-more-menu .stable-label { justify-items: start; }

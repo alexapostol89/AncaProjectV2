@@ -22,7 +22,8 @@
     "login": "Log ind",
     "logout": "Log ud",
     "openMenu": "Åbn menu",
-    "closeMenu": "Luk menu"
+    "closeMenu": "Luk menu",
+    "more": "Mere"
   },
   "languageSelector": {
     "label": "Vælg sprog"
@@ -253,7 +254,9 @@
     "emailTaken": "Der findes allerede en konto med denne e-mail.",
     "tooManyRequests": "For mange forsøg. Vent et minut, og prøv igen.",
     "networkError": "Kunne ikke kontakte serveren. Tjek din internetforbindelse.",
-    "serverError": "Der opstod en fejl. Prøv venligst igen."
+    "serverError": "Der opstod en fejl. Prøv venligst igen.",
+    "privacyAccept": "Jeg har læst og accepterer <policy>privatlivspolitikken (GDPR)</policy>.",
+    "privacyRequired": "Du skal acceptere privatlivspolitikken for at oprette en konto."
   },
   "journal": {
     "subtitle": "En guide til forandring og selvransagelse",

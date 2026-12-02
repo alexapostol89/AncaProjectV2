@@ -31,6 +31,13 @@ public class RegisterRequest
     [StringLength(128, MinimumLength = PasswordRules.MinLength, ErrorMessage = PasswordRules.Message)]
     [RegularExpression(PasswordRules.Pattern, ErrorMessage = PasswordRules.Message)]
     public string Password { get; set; } = string.Empty;
+
+    /// <summary>
+    /// The privacy policy (GDPR) checkbox on the sign-up form. An account can't be created
+    /// without it, so the account's CreatedAt is also the moment the policy was accepted.
+    /// </summary>
+    [Range(typeof(bool), "true", "true", ErrorMessage = "Trebuie să accepți politica de confidențialitate.")]
+    public bool AcceptPrivacyPolicy { get; set; }
 }
 
 public class LoginRequest
