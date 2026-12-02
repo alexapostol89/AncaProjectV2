@@ -50,13 +50,16 @@ for (const language of ['en', 'ro', 'da']) {
 
     lines.push('[additional public website facts]');
     supplemental.siteFacts.forEach((fact) => lines.push(`site fact: ${fact}`));
-    lines.push('', '[reviews: original Romanian text]');
+    lines.push('', '[reviews]');
+    lines.push(`reviews page: ${locale.reviews.title}. ${locale.reviews.intro}`);
     supplemental.reviews.forEach((review, index) => {
-        lines.push(`review.${index + 1}: ${review.quote}${review.author ? ` — ${review.author}` : ''}`);
+        lines.push(`review.${index + 1}: ${locale.reviews.items[index]}${review.author ? ` — ${review.author}` : ''}`);
     });
-    lines.push('', '[free resources: original Romanian titles and descriptions]');
+    lines.push('', '[free resources]');
+    lines.push(`free resources page: ${locale.freeResources.title}. ${locale.freeResources.intro}`);
     supplemental.resources.forEach((resource, index) => {
-        lines.push(`resource.${index + 1}: ${resource.title} — ${resource.description} — URL: ${resource.href}${resource.notice ? ` — Notice: ${resource.notice}` : ''}`);
+        const text = locale.freeResources.items[index];
+        lines.push(`resource.${index + 1}: ${text.title} — ${text.description} — URL: ${resource.href}${text.notice ? ` — Notice: ${text.notice}` : ''}`);
     });
 
     fs.writeFileSync(path.join(outputDir, `${language}.txt`), `${lines.join('\n')}\n`, 'utf8');

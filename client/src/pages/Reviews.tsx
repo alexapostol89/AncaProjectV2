@@ -1,27 +1,29 @@
+import { useTranslation } from 'react-i18next';
 import '../Css/Reviews.css';
 import publicChatContent from '../content/publicChatContent.json';
 
-const reviews = publicChatContent.reviews;
-
-
+const reviewMeta = publicChatContent.reviews;
 
 export default function Reviews() {
+    const { t } = useTranslation();
+    const quotes = t('reviews.items', { returnObjects: true }) as string[];
+
     return (
         <main className="page-content reviews-page">
             <header className="reviews-hero">
                 <div className="reviews-hero-copy">
-                    <span className="page-subtitle">Cuvinte care mă încurajează</span>
-                    <h1>Experiența celor care au lucrat cu mine</h1>
-                    <p>Fiecare parcurs este unic. Iată câteva gânduri împărtășite de oameni care mi-au oferit încrederea lor.</p>
+                    <span className="page-subtitle">{t('reviews.subtitle')}</span>
+                    <h1>{t('reviews.title')}</h1>
+                    <p>{t('reviews.intro')}</p>
                 </div>
-                <img src="/4.jpg" alt="Un spațiu cald și primitor pentru întâlniri și conversații" />
+                <img src="/4.jpg" alt={t('reviews.imageAlt')} />
             </header>
 
-            <section className="reviews-grid" aria-label="Recenzii de la clienți">
-                {reviews.map((review, index) => (
+            <section className="reviews-grid" aria-label={t('reviews.listLabel')}>
+                {reviewMeta.map((review, index) => (
                     <blockquote className={`review-card${review.featured ? ' review-card-featured' : ''}`} key={index}>
                         <span className="review-mark" aria-hidden="true">“</span>
-                        <p>{review.quote}</p>
+                        <p>{quotes[index]}</p>
                         {review.author && <footer>{review.author}</footer>}
                     </blockquote>
                 ))}

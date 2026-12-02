@@ -461,5 +461,63 @@
     "thinking": "Preparing a reply…",
     "error": "I couldn't connect just now. Please try again or use the contact page.",
     "disclaimer": "Messages are processed by the AI provider. For general information only; please don't share sensitive personal or health details. Not monitored for emergencies."
+  },
+  "reviews": {
+    "subtitle": "Words that encourage me",
+    "title": "The experience of those who have worked with me",
+    "intro": "Every journey is unique. Here are a few thoughts shared by people who gave me their trust.",
+    "imageAlt": "A warm, welcoming space for meetings and conversations",
+    "listLabel": "Client reviews",
+    "items": [
+      "The sessions with you are the best investment I have made in myself this past year.",
+      "I completely changed my life, saved my marriage and my family, and rediscovered who I am.",
+      "For me, the process with Anca was like the moment a child learns to ride a bike. At first you are afraid. You have no balance. You look down, you doubt yourself, you almost want to give up before you even start. Anca is the person who holds the bike from behind. She doesn't control your direction. She doesn't pedal for you. She just holds on firmly, enough for you to know you won't fall. She tells you to look ahead. To trust. At some point, you realise you are pedalling on your own and she is there, in a corner, clapping for you ❤️. In the sessions I didn't get quick fixes or recipes for life. I got something far more valuable: real presence, patience, a safe space where I could be vulnerable, sometimes emotionally messy, without feeling judged. The problems didn't disappear overnight, but they no longer seemed impossible to carry, because I was learning to keep my own balance. I feel deep gratitude and admiration for the way she works and for the person she is, for the gentleness with which she supports, for the clarity with which she mirrors and for the calm she brings to such a fragile process.",
+      "Our conversations do me a lot of good. I feel much more in control of myself and more decisive in my relationships with others. I share my point of view with more courage, without the fear of losing the people in my life if I don't please them.",
+      "I am so grateful to have the chance to talk with you and be guided by you. On my own it was very hard. I am enormously glad I am going through this process now and not later, when it might have been too late… I truly don't have enough words to thank you for this.",
+      "Thank you for all the support, empathy, patience and warmth you bring to every conversation and session. Thank you for never saying “you must”, for the patience to let me decide for myself when to approach the realisations I need, and for guidance that is so subtle yet so important. You give me the courage and confidence that I can do this without help, but that it is perfectly fine to ask for it. Thank you for every kind thought and every bit of care.",
+      "If you are looking for a specialist with whom you can feel a positive, comfortable connection, and who has the right experience and expertise to address your needs and expectations, Anca is the person you are looking for. I felt that she trusted me, and so I could trust her too. I felt motivated and supported, which mattered enormously. From the very first minutes of my first conversation with Anca, I felt safe – that I and all my fears could relax, because she is the person who will guide me the way I need.",
+      "We explored memories and past experiences that had shaped the way I related to myself and to the world around me. These discoveries helped me better understand the reasons behind certain emotional and behavioural reactions and identify some unhealthy patterns.",
+      "Heartfelt thanks for the patience, understanding, support and all the emotional support you gave me. Without your guidance I would not have managed to regain my dignity and lift my head up again. Today, thanks to you, I can say that I am a person of integrity, I accept myself and I love myself. Thank you from the bottom of my heart for your time, the exercises and the advice; they helped, and they still help a great deal. I wholeheartedly recommend sessions with you and mention you every chance I get – you do so much good wherever you go! Thank you so much once again!",
+      "I also want to thank you from the bottom of my heart for all the support, patience and understanding you give me. Every session with you helps me get to know myself better and take real steps towards healing. I feel safe and heard in your presence, and that means an enormous amount to me. I am grateful for your empathy and professionalism, and I am glad to have you by my side in this process."
+    ]
+  },
+  "freeResources": {
+    "subtitle": "Materials for you",
+    "title": "Free resources",
+    "intro": "Here you will find materials that can support you in moments of reflection, relaxation and self-discovery.",
+    "listLabel": "Free resources",
+    "notice": "Note: {{text}}",
+    "open": "Open resource",
+    "items": [
+      {
+        "title": "Guided meditation",
+        "description": "A moment of calm and of reconnecting with yourself."
+      },
+      {
+        "title": "Exercise – beliefs and self-image",
+        "description": "An exercise for exploring your beliefs and the way you see yourself."
+      },
+      {
+        "title": "Checklist – are you in a toxic relationship?",
+        "description": "Reflection questions about the relationship you are in.",
+        "notice": "This is not an assessment or diagnostic tool."
+      },
+      {
+        "title": "Find out if I can be your psychologist",
+        "description": "Learn more about how your needs fit with the way I work."
+      },
+      {
+        "title": "Check how many green flags your relationship has",
+        "description": "A material to help you reflect on the healthy signs in your relationship."
+      },
+      {
+        "title": "Free mini-guide – First aid for anxiety. 5 quick steps to feel safe",
+        "description": "A mini-guide with five steps for the moments when anxiety shows up."
+      },
+      {
+        "title": "“The Lake” guided meditation (demo of a meditation pack for relaxation, mental clarity, a sense of safety and less overthinking)",
+        "description": "A demo meditation for relaxation and mental clarity."
+      }
+    ]
   }
 }

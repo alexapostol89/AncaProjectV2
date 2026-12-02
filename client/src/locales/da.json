@@ -461,5 +461,63 @@
     "thinking": "Jeg forbereder et svar…",
     "error": "Jeg kunne ikke oprette forbindelse lige nu. Prøv igen, eller brug kontaktsiden.",
     "disclaimer": "Beskeder behandles af AI-udbyderen. Kun til generel information; del ikke følsomme personlige eller helbredsmæssige oplysninger. Chatten overvåges ikke ved nødsituationer."
+  },
+  "reviews": {
+    "subtitle": "Ord, der opmuntrer mig",
+    "title": "Oplevelser fra dem, der har arbejdet med mig",
+    "intro": "Hvert forløb er unikt. Her er nogle tanker fra mennesker, der har vist mig deres tillid.",
+    "imageAlt": "Et varmt og imødekommende rum til møder og samtaler",
+    "listLabel": "Anmeldelser fra klienter",
+    "items": [
+      "Sessionerne med dig er den bedste investering, jeg har gjort i mig selv det seneste år.",
+      "Jeg har fuldstændig ændret mit liv, reddet mit ægteskab og min familie og genopdaget, hvem jeg er.",
+      "For mig var forløbet med Anca som det øjeblik, hvor et barn lærer at cykle. I starten er du bange. Du har ingen balance. Du kigger ned, du tvivler, du har næsten lyst til at give op, før du overhovedet er begyndt. Anca er det menneske, der holder cyklen bagfra. Hun styrer ikke din retning. Hun træder ikke i pedalerne for dig. Hun holder bare fast, nok til at du ved, at du ikke falder. Hun siger, at du skal kigge fremad. At du skal have tillid. På et tidspunkt opdager du, at du cykler selv, og hun står der i et hjørne og klapper for dig ❤️. I sessionerne fik jeg ikke hurtige løsninger eller opskrifter på livet. Jeg fik noget langt mere værdifuldt: ægte nærvær, tålmodighed og et trygt rum, hvor jeg kunne være sårbar, nogle gange følelsesmæssigt rodet, uden at føle mig dømt. Problemerne forsvandt ikke fra den ene dag til den anden, men de virkede ikke længere umulige at bære, fordi jeg lærte selv at holde balancen. Jeg føler dyb taknemmelighed og beundring for den måde, hun arbejder på, og for det menneske, hun er – for den nænsomhed, hun støtter med, for den klarhed, hun spejler med, og for den ro, hun bringer ind i en så skrøbelig proces.",
+      "Vores samtaler gør mig rigtig godt. Jeg føler mig meget mere herre over mig selv og mere beslutsom i mine relationer til andre. Jeg siger min mening med mere mod, uden frygt for at miste menneskerne i mit liv, hvis jeg ikke gør dem tilpas.",
+      "Jeg er så taknemmelig for at have muligheden for at tale med dig og blive guidet af dig. På egen hånd var det meget svært. Jeg er enormt glad for, at jeg går igennem denne proces nu og ikke senere, hvor det måske ville have været for sent… Jeg har virkelig ikke ord nok til at takke dig for det.",
+      "Tak for al den støtte, empati, tålmodighed og varme, du viser i hver samtale og session. Tak, fordi der aldrig er noget, jeg „skal“, for tålmodigheden til at lade mig selv bestemme, hvornår jeg tager fat på de erkendelser, jeg har brug for, og for en vejledning, der er så subtil, men så vigtig. Du giver mig mod og tillid til, at jeg kan klare det uden hjælp, men at det er helt i orden at bede om den. Tak for hver en venlig tanke og al din omsorg.",
+      "Hvis du leder efter en specialist, som du kan føle en positiv og behagelig forbindelse med, og som har den rette erfaring og ekspertise til at imødekomme dine behov og forventninger, så er Anca den, du leder efter. Jeg følte, at hun havde tillid til mig, og derfor kunne jeg også have tillid til hende. Jeg følte mig motiveret og støttet, og det betød enormt meget. Allerede fra de første minutter af min første samtale med Anca følte jeg mig tryg – at jeg og al min frygt kunne slappe af, fordi hun er det menneske, der vil guide mig, som jeg har brug for.",
+      "Vi udforskede minder og oplevelser fra fortiden, som havde påvirket den måde, jeg forholdt mig til mig selv og verden omkring mig på. Disse opdagelser hjalp mig med bedre at forstå årsagerne bag visse følelsesmæssige og adfærdsmæssige reaktioner og med at identificere nogle usunde mønstre.",
+      "Hjertelig tak for tålmodigheden, forståelsen, støtten og al den følelsesmæssige opbakning, du har givet mig. Uden din vejledning ville jeg ikke have formået at genvinde min værdighed og løfte hovedet igen. I dag kan jeg takket være dig sige, at jeg er et helstøbt menneske, at jeg accepterer mig selv og elsker mig selv. Tak af hjertet for din tid, øvelserne og rådene; de har hjulpet og hjælper stadig rigtig meget. Jeg anbefaler varmt sessioner med dig og nævner dig, hver gang jeg får chancen – du gør så meget godt, hvor end du kommer! Tusind tak endnu en gang!",
+      "Jeg vil også gerne takke dig af hjertet for al den støtte, tålmodighed og forståelse, du giver mig. Hver session med dig hjælper mig med at lære mig selv bedre at kende og tage reelle skridt mod heling. Jeg føler mig tryg og hørt i dit nærvær, og det betyder enormt meget for mig. Jeg er taknemmelig for din empati og professionalisme, og jeg er glad for at have dig ved min side i denne proces."
+    ]
+  },
+  "freeResources": {
+    "subtitle": "Materialer til dig",
+    "title": "Gratis ressourcer",
+    "intro": "Her finder du materialer, der kan støtte dig i stunder med refleksion, afslapning og selvindsigt.",
+    "listLabel": "Gratis ressourcer",
+    "notice": "Bemærk: {{text}}",
+    "open": "Åbn ressourcen",
+    "items": [
+      {
+        "title": "Guidet meditation",
+        "description": "Et øjeblik med ro og genforbindelse med dig selv."
+      },
+      {
+        "title": "Øvelse – overbevisninger og selvbillede",
+        "description": "En øvelse i at udforske dine overbevisninger og den måde, du ser dig selv på."
+      },
+      {
+        "title": "Tjekliste – er du i et toksisk forhold?",
+        "description": "Refleksionsspørgsmål om det forhold, du er i.",
+        "notice": "Dette er ikke et vurderings- eller diagnoseværktøj."
+      },
+      {
+        "title": "Find ud af, om jeg kan være din psykolog",
+        "description": "Læs mere om, hvordan dine behov passer til min måde at arbejde på."
+      },
+      {
+        "title": "Tjek, hvor mange green flags dit forhold har",
+        "description": "Et materiale, der hjælper dig med at reflektere over de sunde tegn i dit forhold."
+      },
+      {
+        "title": "Gratis miniguide – Førstehjælp ved angst. 5 hurtige trin til at føle dig tryg",
+        "description": "En miniguide med fem trin til de øjeblikke, hvor angsten melder sig."
+      },
+      {
+        "title": "Guidet meditation „Søen“ (demo af en meditationspakke til afslapning, mental klarhed, tryghed og mindre overtænkning)",
+        "description": "En demo-meditation til afslapning og mental klarhed."
+      }
+    ]
   }
 }

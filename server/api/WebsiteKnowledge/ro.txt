@@ -244,7 +244,8 @@ site fact: The public booking page is for registered clients. A booking request 
 site fact: Public pages: /despre, /servicii, /studii (redirects to Studies within About), /preturi, /contact, /jurnal, /recenzii, and /resurse-gratuite. Booking is at /booking.
 site fact: For direct contact, use the form on /contact. Do not invent a phone number or email address.
 
-[reviews: original Romanian text]
+[reviews]
+reviews page: Experiența celor care au lucrat cu mine. Fiecare parcurs este unic. Iată câteva gânduri împărtășite de oameni care mi-au oferit încrederea lor.
 review.1: Sesiunile cu tine sunt cea mai bună investiție în mine din ultimul an.
 review.2: Mi-am schimbat complet viața, mi-am salvat căsnicia și familia, am redescoperit cine sunt. — A.C.
 review.3: Pentru mine, procesul cu Anca a fost ca momentul acela în care un copil învață să meargă pe bicicletă. La început îți este teamă. Nu ai echilibru. Te uiți în jos, te îndoiești, aproape că vrei să renunți înainte să începi. Anca este acel om care ține bicicleta din spate. Nu îți controlează direcția. Nu pedalează în locul tău. Doar ține ferm, suficient cât să știi că nu vei cădea. Îți spune să te uiți înainte. Să ai încredere. La un moment dat, realizezi că pedalezi singură și ea e acolo, într-un colț, bătând din palme pentru tine ❤️. În ședințe nu am primit soluții rapide sau rețete pentru viață. Am primit ceva mult mai valoros: prezență reală, răbdare, un spațiu sigur în care am putut fi vulnerabilă, uneori dezordonată emoțional, fără să mă simt judecată. Problemele nu dispăreau peste noapte, dar nu mai păreau imposibil de dus, pentru că învățam să îmi țin singură echilibrul. Simt profundă recunoștință și admirație pentru felul în care lucrează și pentru omul care este, pentru delicatețea cu care susține, pentru claritatea cu care oglindește și pentru liniștea pe care o aduce într-un proces atât de fragil. — A.B.
@@ -256,7 +257,8 @@ review.8: Am explorat amintiri și experiențe din trecut care au avut un impact
 review.9: Mulțumesc din suflet pentru răbdare, înțelegere, sprijin și tot suportul emoțional oferit. Fără ghidarea ta nu aș fi reușit să îmi recâștig demnitatea și să ridic capul din pământ. Astăzi, datorită ție, pot să spun că sunt un om integru, mă accept și mă iubesc pe mine. Îți mulțumesc din suflet pentru timpul acordat, exercițiile și sfaturile date; au ajutat și încă ajută în continuare foarte mult. Recomand cu sufletul deschis ședințele cu tine și te pomenesc de fiecare dată când am ocazia, faci mult bine pe unde treci! Mulțumesc mult încă o dată! — P.M.S.
 review.10: Totodată vreau să îți mulțumesc din suflet pentru tot sprijinul, răbdarea și înțelegerea pe care mi le oferi. Fiecare ședință cu tine mă ajută să mă cunosc mai bine și să fac pași reali spre vindecare. Mă simt în siguranță și ascultată în prezența ta, iar asta înseamnă enorm pentru mine. Sunt recunoscătoare pentru empatia și profesionalismul tău și mă bucur că te am alături în acest proces. — E.L.
 
-[free resources: original Romanian titles and descriptions]
+[free resources]
+free resources page: Resurse gratuite. Găsești aici materiale care te pot sprijini în momentele de reflecție, relaxare și autocunoaștere.
 resource.1: Meditație ghidată — Un moment de liniște și reconectare cu tine. — URL: https://drive.google.com/file/d/1fWHRb2YmG-2hOW527iuHSq81N6uNj4od/view?usp=drivesdk
 resource.2: Exercițiu – credințe și imagine de sine — Un exercițiu de explorare a convingerilor și a felului în care te vezi. — URL: https://drive.google.com/file/d/1JYRem3NIpVF4amzID7N6ajJhdy7A6kJw/view?usp=sharing
 resource.3: Checklist – ești într-o relație toxică? — Întrebări de reflecție despre relația în care te afli. — URL: https://drive.google.com/file/d/1qGOBVr4l0-Esjqw3WjAw2pY5rDZYqoH-/view?usp=sharing — Notice: Acesta nu este un instrument de evaluare sau de diagnosticare.
