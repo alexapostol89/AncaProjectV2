@@ -392,27 +392,16 @@ Add it to `TARGETS` in `client/scripts/translate.mjs` (with its DeepL code), to 
 
 ## 9. Responsive design
 
-**Navbar** — no fixed breakpoint for the menu: `useNavbarLayout` measures the bar live
-(so it works at any screen size, browser zoom, Windows scaling, scrollbar width or language)
-and the login / logout button always stays visible:
-
-| Room in the bar | Behaviour |
-|---|---|
-| Everything fits | All links in a row |
-| Not all links fit | As many links as fit stay in the row, the rest go under a **More ☰** dropdown |
-| Fewer than 3 links fit | All links move into the **☰ dropdown menu** |
-
-Nav texts keep the width of their longest translation (`StableLabel`), so switching language doesn't move anything.
-
-Other breakpoints (see the bottom of `Css/App.css`):
+Breakpoints (see the bottom of `Css/App.css`):
 
 | Width | Behaviour |
 |---|---|
 | ≥ 1800px / ≥ 2400px | Whole site scaled up 15% / 35% via `--page-zoom` (so it isn't tiny on big monitors) |
-| ≤ 2200px | Language codes (RO / EN / DA) and the user's first name hidden: flags and icons only |
-| ≤ 1440px (and 1800–2100px, which is zoomed) | Brand subtitle hidden, smaller gaps |
+| ≤ 1440px | Login/logout buttons show only their icon; brand subtitle hidden |
+| ≤ 1200px | Language codes hidden (flags only) |
+| ≤ 1100px | Navigation moves into the **☰ dropdown menu** |
 | ≤ ~900px | Page grids become one column (each page's CSS); home slider grows with its content, arrows hidden |
-| ≤ 600px | Compact phone header; language flags move into the ☰ menu; Log in / Log out show only their icon |
+| ≤ 600px | Compact phone header; language flags move into the ☰ menu |
 
 Check new pages at **360, 768, 1024, 1280, 1920 and 2560px** — there must be no horizontal scrolling.
 If you use `vh` units for heights, divide by `var(--page-zoom)` (see `.hero-slider-container`).
