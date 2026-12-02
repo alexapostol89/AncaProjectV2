@@ -57,7 +57,7 @@ public sealed class BookingsEndpointTests : IDisposable
 
         Assert.Equal(HttpStatusCode.OK, response.StatusCode);
         var body = await ApiFactory.ReadAsync<AvailabilityResponse>(response);
-        Assert.Equal(12, body!.Slots.Count);
+        Assert.Equal(10, body!.Slots.Count);
         Assert.Equal(TestTime.Slot(_day, 0), body.Slots[0].Start);
     }
 
@@ -70,7 +70,7 @@ public sealed class BookingsEndpointTests : IDisposable
 
         var body = await ApiFactory.ReadAsync<AvailabilityResponse>(await client.GetAsync($"/api/bookings/availability?date={_day:yyyy-MM-dd}"));
 
-        Assert.Equal(11, body!.Slots.Count);
+        Assert.Equal(9, body!.Slots.Count);
         Assert.DoesNotContain(body.Slots, s => s.Start == TestTime.Slot(_day, 0));
     }
 

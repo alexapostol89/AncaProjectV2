@@ -27,6 +27,7 @@ public sealed class AuthorizationTests : IDisposable
         "POST /api/auth/register",
         "POST /api/auth/login",
         "POST /api/contact",
+        "POST /api/chat",
     ];
 
     private List<(string Name, Endpoint Endpoint)> AllEndpoints()

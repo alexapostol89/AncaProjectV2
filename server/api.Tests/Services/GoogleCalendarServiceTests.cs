@@ -62,13 +62,13 @@ public sealed class GoogleCalendarServiceTests
     }
 
     [Fact]
-    public async Task Free_day_returns_twelve_slots_and_uses_the_access_token()
+    public async Task Free_day_returns_ten_slots_and_uses_the_access_token()
     {
         GoogleWorks();
 
         var slots = await CreateService().GetAvailabilityAsync(_day, CancellationToken.None);
 
-        Assert.Equal(12, slots.Count);
+        Assert.Equal(10, slots.Count);
         Assert.Equal(TestTime.At(_day, 10, 0), slots[0].Start);
         Assert.Equal("Bearer access-1", Assert.Single(_google.To("freeBusy")).Authorization);
     }
@@ -76,14 +76,14 @@ public sealed class GoogleCalendarServiceTests
     [Fact]
     public async Task Busy_time_in_google_removes_overlapping_slots()
     {
-        // 11:00–12:00 overlaps the 10:50 and 11:40 slots.
-        GoogleWorks(Busy(TestTime.At(_day, 11, 0), 60));
+        // 11:30–12:30 overlaps the 11:00 and 12:00 slots.
+        GoogleWorks(Busy(TestTime.At(_day, 11, 30), 60));
 
         var slots = await CreateService().GetAvailabilityAsync(_day, CancellationToken.None);
 
-        Assert.Equal(10, slots.Count);
-        Assert.DoesNotContain(slots, s => s.Start == TestTime.At(_day, 10, 50));
-        Assert.DoesNotContain(slots, s => s.Start == TestTime.At(_day, 11, 40));
+        Assert.Equal(8, slots.Count);
+        Assert.DoesNotContain(slots, s => s.Start == TestTime.At(_day, 11, 0));
+        Assert.DoesNotContain(slots, s => s.Start == TestTime.At(_day, 12, 0));
         Assert.Contains(slots, s => s.Start == TestTime.At(_day, 10, 0));
     }
 

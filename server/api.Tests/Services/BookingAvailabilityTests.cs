@@ -8,13 +8,14 @@ namespace api.Tests.Services;
 public sealed class BookingAvailabilityTests : BookingServiceTestBase
 {
     [Fact]
-    public async Task Empty_day_offers_all_twelve_50_minute_slots_from_10_to_20()
+    public async Task Empty_day_offers_ten_hourly_50_minute_slots_from_10_to_20()
     {
         var slots = await CreateService().GetAvailabilityAsync(Day, CancellationToken.None);
 
-        Assert.Equal(12, slots.Count);
+        Assert.Equal(10, slots.Count);
         Assert.Equal(TestTime.At(Day, 10, 0), slots[0].Start);
-        Assert.Equal(TestTime.At(Day, 20, 0), slots[^1].End);
+        Assert.Equal(TestTime.At(Day, 19, 0), slots[^1].Start);
+        Assert.True(slots[^1].End <= TestTime.At(Day, 20, 0));
         Assert.All(slots, s => Assert.Equal(TimeSpan.FromMinutes(50), s.End - s.Start));
     }
 
@@ -34,7 +35,7 @@ public sealed class BookingAvailabilityTests : BookingServiceTestBase
 
         var slots = await CreateService().GetAvailabilityAsync(Day, CancellationToken.None);
 
-        Assert.Equal(11, slots.Count);
+        Assert.Equal(9, slots.Count);
         Assert.DoesNotContain(slots, s => s.Start == busy);
     }
 
@@ -48,7 +49,7 @@ public sealed class BookingAvailabilityTests : BookingServiceTestBase
         var slots = await CreateService().GetAvailabilityAsync(Day, CancellationToken.None);
 
         Assert.DoesNotContain(slots, s => s.Start == held);
-        Assert.Equal(11, slots.Count);
+        Assert.Equal(9, slots.Count);
     }
 
     [Fact]
@@ -73,7 +74,7 @@ public sealed class BookingAvailabilityTests : BookingServiceTestBase
         var slots = await CreateService().GetAvailabilityAsync(Day, CancellationToken.None);
 
         Assert.Contains(slots, s => s.Start == freed);
-        Assert.Equal(12, slots.Count);
+        Assert.Equal(10, slots.Count);
     }
 
     [Fact]
@@ -85,7 +86,7 @@ public sealed class BookingAvailabilityTests : BookingServiceTestBase
 
         var slots = await CreateService().GetAvailabilityAsync(Day, CancellationToken.None);
 
-        Assert.Equal(12, slots.Count);
+        Assert.Equal(10, slots.Count);
     }
 
     [Fact]
