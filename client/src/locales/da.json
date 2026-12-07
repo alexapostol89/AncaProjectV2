@@ -55,7 +55,7 @@
       "Psykologen gennemgår anmodningen. Når den er godkendt, føjes sessionen til klinikkens Google Kalender, og du modtager en invitation via e-mail med et Google Meet-link.",
       "I din profil kan du til enhver tid se dine anmodninger, ændre dine oplysninger eller slette din konto."
     ],
-    "siteGoogle": "Hjemmesiden er udelukkende forbundet med klinikkens egen Google Kalender: Den registrerer, hvilke tidspunkter der allerede er optaget, så der kun tilbydes ledige tidsrum, og opretter en begivenhed for hver godkendt konsultation. Besøgende logger aldrig ind med Google, og hjemmesiden får aldrig adgang til deres Google-konto.",
+    "siteGoogle": "Hjemmesiden er udelukkende forbundet med klinikkens egen Google Kalender: Den registrerer, hvilke tidspunkter der allerede er optaget, så der kun tilbydes ledige tidsrum, og opretter en begivenhed for hver godkendt konsultation. Besøgende logger aldrig ind med Google, og hjemmesiden får aldrig adgang til deres Google-konto. AI-assistenten giver kun tekstsvar om klinikken og bruges ikke til at skabe, redigere eller distribuere intime billeder, herunder intime billeder uden samtykke (NCII).",
     "sitePrivacy": "Læs privatlivspolitikken"
   },
   "about": {

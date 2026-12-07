@@ -55,7 +55,7 @@
       "Psihologul analizează cererea. Odată ce aceasta este aprobată, ședința este adăugată în Google Calendar-ul cabinetului, iar dumneavoastră primiți o invitație prin e-mail cu un link către Google Meet.",
       "În profilul tău poți vedea solicitările tale, îți poți modifica datele sau îți poți șterge contul în orice moment."
     ],
-    "siteGoogle": "Site-ul web se conectează exclusiv la Calendarul Google al cabinetului: acesta identifică intervalele orare deja ocupate, astfel încât să fie oferite doar intervalele libere, și creează evenimentul pentru fiecare ședință aprobată. Vizitatorii nu se autentifică niciodată prin Google, iar site-ul web nu accesează niciodată contul lor Google.",
+    "siteGoogle": "Site-ul web se conectează exclusiv la Calendarul Google al cabinetului: acesta identifică intervalele orare deja ocupate, astfel încât să fie oferite doar intervalele libere, și creează evenimentul pentru fiecare ședință aprobată. Vizitatorii nu se autentifică niciodată prin Google, iar site-ul web nu accesează niciodată contul lor Google. Asistentul AI oferă doar răspunsuri text despre cabinet și nu este folosit pentru a crea, edita sau distribui imagini intime, inclusiv imagini intime neconsensuale (NCII).",
     "sitePrivacy": "Citiți politica de confidențialitate"
   },
   "about": {
