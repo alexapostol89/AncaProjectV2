@@ -46,7 +46,17 @@
     "counselingDesc": "Et varmt, empatisk og fortroligt rum til at forstå hverdagens udfordringer.",
     "details": "Læs om ydelsen",
     "photoAlt": "Anca – psykoterapeut",
-    "slide": "Slide {{number}}"
+    "slide": "Slide {{number}}",
+    "siteTitle": "Om denne hjemmeside",
+    "siteIntro": "Anca Alexandra Berbunschi er hjemmesiden for den private psykologpraksis, der drives af Anca Alexandra Berbunschi, psykolog og integrativ psykoterapeut. Her præsenteres praksis og dens tilbud, og klienter kan booke terapisessioner online.",
+    "siteSteps": [
+      "Se vores ydelser, priser og oplysninger om klinikken. Der kræves ingen konto.",
+      "Opret en gratis konto og book en session: Vælg en ledig dato og et ledigt tidspunkt i kalenderen.",
+      "Psykologen gennemgår anmodningen. Når den er godkendt, føjes sessionen til klinikkens Google Kalender, og du modtager en invitation via e-mail med et Google Meet-link.",
+      "I din profil kan du til enhver tid se dine anmodninger, ændre dine oplysninger eller slette din konto."
+    ],
+    "siteGoogle": "Hjemmesiden er udelukkende forbundet med klinikkens egen Google Kalender: Den registrerer, hvilke tidspunkter der allerede er optaget, så der kun tilbydes ledige tidsrum, og opretter en begivenhed for hver godkendt konsultation. Besøgende logger aldrig ind med Google, og hjemmesiden får aldrig adgang til deres Google-konto.",
+    "sitePrivacy": "Læs privatlivspolitikken"
   },
   "about": {
     "subtitle": "Lidt om mig",
@@ -536,7 +546,7 @@
   "privacy": {
     "subtitle": "GDPR",
     "title": "Privatlivspolitik",
-    "updated": "Senest opdateret: 2. december 2026",
+    "updated": "Senest opdateret: 7. december 2026",
     "intro": "Dit privatliv er vigtigt, især når du søger psykologisk støtte. Denne side forklarer i et enkelt sprog, hvilke personoplysninger hjemmesiden indsamler, hvorfor, hvem der hjælper med at behandle dem, og hvilke rettigheder du har efter EU's databeskyttelsesforordning (GDPR).",
     "sections": [
       {
@@ -556,24 +566,28 @@
         "body": "Vi bruger nogle få pålidelige leverandører, hver kun til det, der er nødvendigt for at drive hjemmesiden:\n- **Fly.io** – hosting af hjemmesiden (servere i Frankfurt, Tyskland)\n- **Neon** – database (Amazon Web Services, Frankfurt, Tyskland)\n- **Google** – Kalender og Meet til sessioner, Gmail til e-mail, Gemini til chatassistenten og Google Fonts til hjemmesidens skrifttyper\n- **Resend** – afsendelse af e-mails fra hjemmesiden\nNogle af disse virksomheder har hjemsted i USA. Enhver overførsel af oplysninger uden for Det Europæiske Økonomiske Samarbejdsområde er beskyttet af EU-US Data Privacy Framework eller af Europa-Kommissionens standardkontraktbestemmelser."
       },
       {
-        "title": "5. Hvor længe vi opbevarer dine oplysninger",
-        "body": "- **Konto og anmodninger om sessioner:** indtil du sletter din konto. Sletning fjerner permanent din konto og dine anmodninger.\n- **Beskeder via kontaktformularen:** i klinikkens e-mail, så længe det er nødvendigt for at svare dig og følge op.\n- **Chatsamtaler:** gemmes ikke af hjemmesiden; de fjernes fra din browser, når du lukker fanen eller starter en ny samtale.\n- **Serverlogfiler:** i en kort periode, kun af hensyn til sikkerhed og fejlfinding."
+        "title": "5. Hvordan denne hjemmeside bruger Googles brugerdata",
+        "body": "Hjemmesiden bruger kun Google-API’er i forbindelse med praksisens egen Google-konto (psykologens Google Kalender). Den tilbyder ikke funktionen »Log ind med Google« og får aldrig adgang til en besøgendes eller klients Google-konto.\n- **Hvilke tilladelser:** to Google Kalender-tilladelser. **Ledig/optaget** (calendar.freebusy) bruges til at se, hvilke tidspunkter der allerede er optaget, så reservationssiden kun viser ledige tidsrum. **Begivenheder** (calendar.events) bruges til at oprette en kalenderbegivenhed med et Google Meet-link, når psykologen godkender en anmodning om en session, og til at sende invitationen til klientens e-mailadresse.\n- **Hvad der læses:** kun om et tidspunkt er ledigt eller optaget. Hjemmesiden læser ikke titler, beskrivelser eller deltagere for andre begivenheder i kalenderen.\n- **Hvad der gemmes:** ID'et for den kalenderbegivenhed, der oprettes for en godkendt session, gemmes sammen med sessionsanmodningen. Adgangsoplysningerne til Google opbevares udelukkende på serveren; de sendes aldrig til browseren.\n- **Hvad oplysningerne ikke bruges til:** Data fra Google API’er sælges ikke, bruges ikke til reklame, deles ikke med tredjeparter, bruges ikke til at oprette profiler og bruges ikke til at træne modeller inden for kunstig intelligens eller maskinlæring.\n- **Begrænset brug:** Hjemmesidens brug og overførsel af oplysninger modtaget fra Google API’er overholder [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy), herunder kravene til begrænset brug.\n- **Chatassistent:** Google Gemini bruges udelukkende til at skrive korte tekstsvar om klinikken og dens ydelser. Hjemmesiden opretter eller redigerer ikke billeder med nogen Google-tjeneste.\nKalenderbegivenheder for godkendte sessioner forbliver i praksisens kalender som en registrering af aftalen; du kan anmode om, at de slettes, ved at skrive til [psihologancaalexandra@gmail.com](mailto:psihologancaalexandra@gmail.com). Klinikken kan til enhver tid trække hjemmesidens adgang til sin kalender tilbage via sin Google-konto (https://myaccount.google.com/permissions)."
       },
       {
-        "title": "6. Dine rettigheder",
-        "body": "Efter GDPR har du ret til at:\n- få indsigt i de personoplysninger, vi har om dig\n- få forkerte oplysninger rettet\n- få dine oplysninger slettet\n- begrænse eller gøre indsigelse mod vores brug af dem\n- modtage dine oplysninger i et overførbart format\nDu kan selv ændre dit navn og din adgangskode og slette din konto på din [profilside](/profil). For alt andet kan du skrive til [psihologancaalexandra@gmail.com](mailto:psihologancaalexandra@gmail.com). Vi svarer inden for en måned.\nHvis du mener, at dine oplysninger ikke behandles korrekt, kan du klage til den rumænske databeskyttelsesmyndighed ANSPDCP (https://www.dataprotection.ro) eller til myndigheden i dit eget land, fx Datatilsynet i Danmark."
+        "title": "6. Hvor længe vi opbevarer dine oplysninger",
+        "body": "- **Konto- og sessionsanmodninger:** indtil du sletter din konto. Når du sletter den, fjernes din konto og dine sessionsanmodninger permanent.\n- **Kontaktbeskeder:** i klinikkens e-mail, så længe det er nødvendigt for at besvare dig og følge op.\n- **Chatsamtaler:** gemmes ikke af hjemmesiden; de slettes fra din browser, når du lukker fanen eller starter en ny samtale.\n- **Serverlogfiler:** i en kort periode, udelukkende til sikkerhedsformål og fejlfinding."
       },
       {
-        "title": "7. Cookies og lagring i din browser",
-        "body": "Hjemmesiden bruger ikke cookies, analyseværktøjer eller reklamesporing. Den gemmer kun det, den har brug for for at fungere, i din browsers lager:\n- din login-session (i op til 8 timer)\n- dit valg af sprog\n- din chatsamtale (indtil du lukker fanen)\nDa denne lagring er strengt nødvendig, kræves der ikke et samtykkebanner. Når siden indlæses, henter din browser også skrifttyperne fra Google Fonts, så Google modtager din IP-adresse."
+        "title": "7. Dine rettigheder",
+        "body": "I henhold til GDPR har du ret til:\n- at få indsigt i de personoplysninger, vi opbevarer om dig\n- at få forkerte oplysninger rettet\n- at få dine oplysninger slettet\n- at begrænse eller gøre indsigelse mod vores brug af oplysningerne\n- at modtage dine oplysninger i et overførbart format\nDu kan selv ændre dit navn og din adgangskode samt slette din konto på din [profilside](/profil). I alle andre tilfælde kan du skrive til [psihologancaalexandra@gmail.com](mailto:psihologancaalexandra@gmail.com). Vi svarer inden for en måned.\nHvis du mener, at dine oplysninger ikke behandles korrekt, kan du klage til den rumænske datatilsynsmyndighed, ANSPDCP (https://www.dataprotection.ro), eller til myndigheden i dit eget land, for eksempel Datatilsynet i Danmark."
       },
       {
-        "title": "8. Sikkerhed",
-        "body": "Al trafik til hjemmesiden er krypteret (HTTPS), adgangskoder gemmes kun som sikre hashes, og kun klinikken har adgang til administrationsområdet."
+        "title": "8. Cookies og lagring i din browser",
+        "body": "Dette websted bruger ikke cookies, analyseværktøjer eller reklamesporingsværktøjer. Det gemmer kun det, der er nødvendigt for, at det kan fungere, i din browsers lager:\n- din loginsession (i op til 8 timer)\n- dit sprogvalg\n- din chat-samtale (indtil du lukker fanen)\nDa denne lagring er strengt nødvendig, er der ikke behov for et samtykkebanner. Når siden indlæses, henter din browser også skrifttyperne fra Google Fonts, så Google modtager din IP-adresse."
       },
       {
-        "title": "9. Ændringer af denne politik",
-        "body": "Hvis vi ændrer den måde, vi behandler personoplysninger på, opdaterer vi denne side og datoen øverst."
+        "title": "9. Sikkerhed",
+        "body": "Al trafik til hjemmesiden er krypteret (HTTPS), adgangskoder gemmes udelukkende som sikre hashværdier, og kun klinikken har adgang til administrationsområdet."
+      },
+      {
+        "title": "10. Ændringer af denne politik",
+        "body": "Hvis vi ændrer vores praksis vedrørende behandling af personoplysninger, vil vi opdatere denne side og datoen øverst på siden."
       }
     ]
   }

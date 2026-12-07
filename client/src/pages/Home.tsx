@@ -32,6 +32,7 @@ export default function Home() {
         { icon: <Video size={28} />, title: t('home.counseling'), desc: t('home.counselingDesc') },
     ];
     const detailedServices = t('services.items', { returnObjects: true });
+    const siteSteps = t('home.siteSteps', { returnObjects: true });
 
     return (
         <div className="page-container">
@@ -110,6 +111,17 @@ export default function Home() {
                         </div>
                     ))}
                 </div>
+            </section>
+
+            {/* What the website is for and how it uses Google Calendar (also required by Google's OAuth review) */}
+            <section className="site-info">
+                <h2>{t('home.siteTitle')}</h2>
+                <p>{t('home.siteIntro')}</p>
+                <ol>
+                    {siteSteps.map((step) => <li key={step}>{step}</li>)}
+                </ol>
+                <p>{t('home.siteGoogle')}</p>
+                <Link to="/confidentialitate" className="site-info-link">{t('home.sitePrivacy')}</Link>
             </section>
         </div>
     );
